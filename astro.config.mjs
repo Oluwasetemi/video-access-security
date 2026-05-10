@@ -2,6 +2,6 @@
 import { defineConfig } from 'astro/config';
 
 export default defineConfig({
-  site: 'https://www.videoaccesssecurity.com',
+  site: 'https://videoaccesssecurity.netlify.app',
   output: 'static',
 });
