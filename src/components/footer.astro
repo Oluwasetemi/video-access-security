@@ -1,0 +1,353 @@
+---
+const currentYear = new Date().getFullYear();
+
+const services = [
+  "CCTV Solutions",
+  "Automated Barrier Systems",
+  "Card & Biometric Access Control",
+  "Fire Alarm & Notification",
+];
+---
+
+<footer class="site-footer">
+  <div class="footer-top-border"></div>
+  <div class="container">
+    <div class="footer-grid">
+      <!-- Brand column -->
+      <div class="footer-brand">
+        <a href="/" class="footer-logo" aria-label="Video-Access Security Solutions home">
+          <svg
+            width="32"
+            height="32"
+            viewBox="0 0 36 36"
+            fill="none"
+            xmlns="http://www.w3.org/2000/svg"
+            aria-hidden="true"
+          >
+            <path
+              d="M18 2L4 8v10c0 8.5 5.9 16.5 14 18.7C26.1 34.5 32 26.5 32 18V8L18 2z"
+              fill="#423795"
+              stroke="#CE1B22"
+              stroke-width="1.5"
+            />
+            <circle cx="18" cy="18" r="5.5" fill="none" stroke="#F8F9FA" stroke-width="1.8" />
+            <circle cx="18" cy="18" r="2.5" fill="#CE1B22" />
+            <rect x="11" y="13" width="14" height="10" rx="2" fill="none" stroke="#F8F9FA" stroke-width="1.2" />
+          </svg>
+          <div class="footer-logo-text">
+            <span class="footer-logo-primary">VIDEO-ACCESS</span>
+            <span class="footer-logo-sub">SECURITY SOLUTIONS LTD</span>
+          </div>
+        </a>
+        <p class="footer-tagline">
+          Full service security company providing state of the art electronic security systems across Jamaica
+          and the Caribbean.
+        </p>
+        <span class="footer-badge">SERVING JAMAICA &amp; ST. KITTS</span>
+      </div>
+
+      <!-- Services column -->
+      <div class="footer-col">
+        <h3 class="footer-heading">Our Services</h3>
+        <ul class="footer-list">
+          {
+            services.map((service) => (
+              <li>
+                <a href="/services" class="footer-link">
+                  <svg
+                    width="10"
+                    height="10"
+                    viewBox="0 0 10 10"
+                    fill="none"
+                    aria-hidden="true"
+                    class="footer-link-icon"
+                  >
+                    <path d="M2 5h6M6 3l2 2-2 2" stroke="#CE1B22" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+                  </svg>
+                  {service}
+                </a>
+              </li>
+            ))
+          }
+        </ul>
+      </div>
+
+      <!-- Jamaica contact -->
+      <div class="footer-col">
+        <h3 class="footer-heading">Jamaica Office</h3>
+        <address class="footer-address">
+          <div class="footer-contact-item">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+              <path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z" fill="#A0AAB4"/>
+            </svg>
+            <span>5 Sundown Crescent, Kingston 10</span>
+          </div>
+          <div class="footer-contact-item">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+              <path d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z" fill="#A0AAB4"/>
+            </svg>
+            <div class="footer-phones">
+              <a href="tel:+18767581909" class="footer-phone">(876) 758-1909</a>
+              <a href="tel:+18767584621" class="footer-phone">(876) 758-4621</a>
+              <a href="tel:+18767585249" class="footer-phone">(876) 758-5249</a>
+            </div>
+          </div>
+        </address>
+      </div>
+
+      <!-- St. Kitts contact -->
+      <div class="footer-col">
+        <h3 class="footer-heading">St. Kitts Office</h3>
+        <address class="footer-address">
+          <div class="footer-contact-item">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+              <path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z" fill="#A0AAB4"/>
+            </svg>
+            <span>South Independence Square Street, Basseterre</span>
+          </div>
+          <div class="footer-contact-item">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+              <path d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z" fill="#A0AAB4"/>
+            </svg>
+            <div class="footer-phones">
+              <a href="tel:+18694651603" class="footer-phone">(869) 465-1603</a>
+            </div>
+          </div>
+        </address>
+      </div>
+    </div>
+
+    <!-- Bottom bar -->
+    <div class="footer-bottom">
+      <p class="footer-copy">
+        &copy; {currentYear} Video-Access Security Solutions Ltd. All rights reserved.
+      </p>
+      <div class="footer-bottom-links">
+        <a href="/" class="footer-bottom-link">Home</a>
+        <a href="/services" class="footer-bottom-link">Services</a>
+        <a href="/about" class="footer-bottom-link">About</a>
+        <a href="/contact" class="footer-bottom-link">Contact</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<style>
+  .site-footer {
+    background-color: var(--color-dark);
+    padding-top: 4rem;
+    padding-bottom: 2rem;
+    position: relative;
+  }
+
+  .footer-top-border {
+    height: 3px;
+    background: linear-gradient(90deg, var(--color-purple) 0%, var(--color-red) 50%, var(--color-purple) 100%);
+  }
+
+  /* Grid layout */
+  .footer-grid {
+    display: grid;
+    grid-template-columns: 1.4fr 1fr 1fr 1fr;
+    gap: 3rem;
+    padding-top: 3.5rem;
+    padding-bottom: 3rem;
+    border-bottom: 1px solid rgba(160, 170, 180, 0.12);
+  }
+
+  /* Brand */
+  .footer-logo {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    text-decoration: none;
+    margin-bottom: 1.25rem;
+  }
+
+  .footer-logo-text {
+    display: flex;
+    flex-direction: column;
+    line-height: 1.15;
+  }
+
+  .footer-logo-primary {
+    font-family: var(--font-display);
+    font-size: 1.15rem;
+    font-weight: 700;
+    letter-spacing: 0.05em;
+    color: var(--color-white);
+  }
+
+  .footer-logo-sub {
+    font-family: var(--font-mono);
+    font-size: 0.45rem;
+    letter-spacing: 0.15em;
+    text-transform: uppercase;
+    color: var(--color-silver);
+  }
+
+  .footer-tagline {
+    font-size: 0.875rem;
+    color: var(--color-silver);
+    line-height: 1.7;
+    margin-bottom: 1.25rem;
+    max-width: 28ch;
+  }
+
+  .footer-badge {
+    display: inline-block;
+    font-family: var(--font-mono);
+    font-size: 0.55rem;
+    font-weight: 500;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: var(--color-red);
+    border: 1px solid rgba(206, 27, 34, 0.4);
+    padding: 0.3rem 0.65rem;
+    border-radius: 2px;
+  }
+
+  /* Columns */
+  .footer-heading {
+    font-family: var(--font-display);
+    font-size: 0.8rem;
+    font-weight: 700;
+    letter-spacing: 0.15em;
+    text-transform: uppercase;
+    color: var(--color-white);
+    margin-bottom: 1.25rem;
+    padding-bottom: 0.6rem;
+    border-bottom: 2px solid var(--color-purple);
+    display: inline-block;
+  }
+
+  .footer-list {
+    display: flex;
+    flex-direction: column;
+    gap: 0.6rem;
+  }
+
+  .footer-link {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    font-size: 0.875rem;
+    color: var(--color-silver);
+    transition: color var(--transition-base);
+  }
+
+  .footer-link:hover {
+    color: var(--color-white);
+  }
+
+  .footer-link-icon {
+    flex-shrink: 0;
+  }
+
+  /* Contact */
+  .footer-address {
+    font-style: normal;
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+  }
+
+  .footer-contact-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 0.6rem;
+    font-size: 0.875rem;
+    color: var(--color-silver);
+  }
+
+  .footer-contact-item svg {
+    flex-shrink: 0;
+    margin-top: 2px;
+  }
+
+  .footer-phones {
+    display: flex;
+    flex-direction: column;
+    gap: 0.3rem;
+  }
+
+  .footer-phone {
+    font-family: var(--font-mono);
+    font-size: 0.82rem;
+    color: var(--color-silver);
+    transition: color var(--transition-base);
+    text-decoration: none;
+  }
+
+  .footer-phone:hover {
+    color: var(--color-red);
+  }
+
+  /* Bottom bar */
+  .footer-bottom {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding-top: 1.5rem;
+    gap: 1rem;
+    flex-wrap: wrap;
+  }
+
+  .footer-copy {
+    font-size: 0.8rem;
+    color: var(--color-silver);
+    opacity: 0.7;
+  }
+
+  .footer-bottom-links {
+    display: flex;
+    gap: 1.5rem;
+  }
+
+  .footer-bottom-link {
+    font-family: var(--font-mono);
+    font-size: 0.72rem;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: var(--color-silver);
+    opacity: 0.6;
+    transition: color var(--transition-base), opacity var(--transition-base);
+  }
+
+  .footer-bottom-link:hover {
+    color: var(--color-white);
+    opacity: 1;
+  }
+
+  /* Responsive */
+  @media (max-width: 1024px) {
+    .footer-grid {
+      grid-template-columns: 1fr 1fr;
+      gap: 2.5rem;
+    }
+
+    .footer-brand {
+      grid-column: 1 / -1;
+    }
+  }
+
+  @media (max-width: 600px) {
+    .footer-grid {
+      grid-template-columns: 1fr;
+    }
+
+    .footer-brand {
+      grid-column: auto;
+    }
+
+    .footer-bottom {
+      flex-direction: column;
+      align-items: flex-start;
+    }
+
+    .footer-bottom-links {
+      flex-wrap: wrap;
+      gap: 1rem;
+    }
+  }
+</style>

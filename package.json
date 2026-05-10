@@ -1,7 +1,8 @@
 {
   "name": "video-access-security",
+  "description": "Official website for Video-Access Security Solutions Ltd — Jamaica & Caribbean",
   "type": "module",
-  "version": "0.0.1",
+  "version": "1.0.0",
   "scripts": {
     "dev": "astro dev",
     "build": "astro build",

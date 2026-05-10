@@ -1,0 +1,957 @@
+---
+import Layout from "../layouts/Layout.astro";
+import Nav from "../components/nav.astro";
+import Footer from "../components/footer.astro";
+---
+
+<Layout
+  title="Contact Us"
+  description="Get in touch with Video-Access Security Solutions Ltd. Offices in Kingston, Jamaica and Basseterre, St. Kitts. Request a free site assessment today."
+>
+  <Nav />
+
+  <!-- ==========================================
+       PAGE HERO
+       ========================================== -->
+  <section class="page-hero" aria-label="Contact page hero">
+    <div class="page-hero-scan" aria-hidden="true"></div>
+    <div class="page-hero-hex" aria-hidden="true">
+      <svg width="100%" height="100%" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid slice">
+        <defs>
+          <pattern id="hexgrid4" x="0" y="0" width="60" height="69.28" patternUnits="userSpaceOnUse">
+            <polygon points="30,0 55,14.43 55,43.3 30,57.74 5,43.3 5,14.43" fill="none" stroke="#F8F9FA" stroke-width="0.6"/>
+            <polygon points="60,34.64 85,49.07 85,77.94 60,92.38 35,77.94 35,49.07" fill="none" stroke="#F8F9FA" stroke-width="0.6"/>
+            <polygon points="0,34.64 25,49.07 25,77.94 0,92.38 -25,77.94 -25,49.07" fill="none" stroke="#F8F9FA" stroke-width="0.6"/>
+          </pattern>
+        </defs>
+        <rect width="100%" height="100%" fill="url(#hexgrid4)" opacity="0.05" />
+      </svg>
+    </div>
+    <div class="container page-hero-inner">
+      <span class="section-label">REACH OUT</span>
+      <h1 class="page-hero-title">CONTACT US</h1>
+      <p class="page-hero-sub">
+        Ready to secure your property? Our team is standing by to arrange a free site assessment
+        and design a solution for your specific needs.
+      </p>
+
+      <!-- Quick contact numbers -->
+      <div class="hero-phones">
+        <div class="hero-phone-group">
+          <span class="hero-phone-country">Jamaica</span>
+          <a href="tel:+18767581909" class="hero-phone-num">(876) 758-1909</a>
+        </div>
+        <div class="hero-phone-divider" aria-hidden="true"></div>
+        <div class="hero-phone-group">
+          <span class="hero-phone-country">St. Kitts</span>
+          <a href="tel:+18694651603" class="hero-phone-num">(869) 465-1603</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================
+       MAIN CONTENT: FORM + DETAILS
+       ========================================== -->
+  <section class="contact-main" aria-labelledby="contact-form-h">
+    <div class="container contact-grid">
+
+      <!-- Left: Contact form -->
+      <div class="contact-form-col">
+        <span class="section-label">SEND A MESSAGE</span>
+        <h2 class="contact-section-title" id="contact-form-h">Request a Free Assessment</h2>
+        <p class="contact-intro">
+          Fill in the form below and one of our security consultants will be in touch within one business day
+          to discuss your requirements.
+        </p>
+
+        <form class="contact-form" name="contact" method="POST" data-netlify="true" netlify-honeypot="bot-field">
+          <div class="form-row">
+            <div class="form-group">
+              <label for="first-name" class="form-label">First Name <span class="form-required" aria-hidden="true">*</span></label>
+              <input
+                type="text"
+                id="first-name"
+                name="first_name"
+                class="form-input"
+                required
+                autocomplete="given-name"
+                placeholder="John"
+              />
+            </div>
+            <div class="form-group">
+              <label for="last-name" class="form-label">Last Name <span class="form-required" aria-hidden="true">*</span></label>
+              <input
+                type="text"
+                id="last-name"
+                name="last_name"
+                class="form-input"
+                required
+                autocomplete="family-name"
+                placeholder="Smith"
+              />
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="email" class="form-label">Email Address <span class="form-required" aria-hidden="true">*</span></label>
+            <input
+              type="email"
+              id="email"
+              name="email"
+              class="form-input"
+              required
+              autocomplete="email"
+              placeholder="john@company.com"
+            />
+          </div>
+
+          <div class="form-group">
+            <label for="phone" class="form-label">Phone Number</label>
+            <input
+              type="tel"
+              id="phone"
+              name="phone"
+              class="form-input"
+              autocomplete="tel"
+              placeholder="(876) 000-0000"
+            />
+          </div>
+
+          <div class="form-group">
+            <label for="company" class="form-label">Company / Organisation</label>
+            <input
+              type="text"
+              id="company"
+              name="company"
+              class="form-input"
+              autocomplete="organization"
+              placeholder="Your Company Ltd"
+            />
+          </div>
+
+          <div class="form-group">
+            <label for="location" class="form-label">Location <span class="form-required" aria-hidden="true">*</span></label>
+            <select id="location" name="location" class="form-input form-select" required>
+              <option value="" disabled selected>Select your location</option>
+              <option value="jamaica">Jamaica</option>
+              <option value="stkitts">St. Kitts</option>
+              <option value="nevis">Nevis</option>
+              <option value="other-caribbean">Other Caribbean Island</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label class="form-label">Services of Interest</label>
+            <div class="form-checkboxes">
+              <label class="checkbox-label">
+                <input type="checkbox" name="services" value="cctv" class="form-checkbox" />
+                <span class="checkbox-custom" aria-hidden="true"></span>
+                CCTV Solutions
+              </label>
+              <label class="checkbox-label">
+                <input type="checkbox" name="services" value="barriers" class="form-checkbox" />
+                <span class="checkbox-custom" aria-hidden="true"></span>
+                Automated Barrier Systems
+              </label>
+              <label class="checkbox-label">
+                <input type="checkbox" name="services" value="access" class="form-checkbox" />
+                <span class="checkbox-custom" aria-hidden="true"></span>
+                Card &amp; Biometric Access Control
+              </label>
+              <label class="checkbox-label">
+                <input type="checkbox" name="services" value="fire" class="form-checkbox" />
+                <span class="checkbox-custom" aria-hidden="true"></span>
+                Fire Alarm &amp; Notification
+              </label>
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="message" class="form-label">Message <span class="form-required" aria-hidden="true">*</span></label>
+            <textarea
+              id="message"
+              name="message"
+              class="form-input form-textarea"
+              required
+              rows="5"
+              placeholder="Tell us about your property and security requirements..."
+            ></textarea>
+          </div>
+
+          <div class="form-group">
+            <label for="how" class="form-label">How did you hear about us?</label>
+            <select id="how" name="how_heard" class="form-input form-select">
+              <option value="" disabled selected>Select an option</option>
+              <option value="referral">Referral / Word of mouth</option>
+              <option value="google">Google search</option>
+              <option value="social">Social media</option>
+              <option value="directory">Business directory</option>
+              <option value="existing-client">Existing client</option>
+              <option value="other">Other</option>
+            </select>
+          </div>
+
+          <button type="submit" class="btn btn-red form-submit">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+              <path d="M22 2L11 13M22 2l-7 20-4-9-9-4 20-7z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+            Send Message
+          </button>
+
+          <p class="form-note">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" aria-hidden="true" style="flex-shrink:0">
+              <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+            Your information is kept strictly confidential and will only be used to respond to your enquiry.
+          </p>
+        </form>
+      </div>
+
+      <!-- Right: Contact details -->
+      <div class="contact-details-col">
+        <span class="section-label">OUR OFFICES</span>
+        <h2 class="contact-section-title">Get in Touch Directly</h2>
+        <p class="contact-intro">
+          Prefer to speak to someone? Call either of our offices directly. Our team is available
+          Monday to Friday, 8 AM – 5 PM local time.
+        </p>
+
+        <!-- Jamaica office -->
+        <div class="office-card office-card--jamaica">
+          <div class="office-card-header">
+            <div class="office-flag">
+              <svg width="36" height="24" viewBox="0 0 36 24" fill="none" aria-hidden="true">
+                <rect width="36" height="24" rx="2" fill="#007749"/>
+                <path d="M0 0l36 24M36 0L0 24" stroke="#FED100" stroke-width="4"/>
+                <path d="M0 0l18 12L0 24" fill="#000000"/>
+                <path d="M36 0L18 12l18 12" fill="#000000"/>
+              </svg>
+            </div>
+            <div>
+              <h3 class="office-title">Jamaica Office</h3>
+              <span class="office-subtitle">Kingston, Jamaica</span>
+            </div>
+          </div>
+
+          <div class="office-detail">
+            <div class="office-detail-icon" aria-hidden="true">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none">
+                <path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z" fill="#CE1B22"/>
+              </svg>
+            </div>
+            <div>
+              <p class="office-detail-label">Address</p>
+              <address class="office-address">
+                5 Sundown Crescent<br />Kingston 10, Jamaica
+              </address>
+            </div>
+          </div>
+
+          <div class="office-detail">
+            <div class="office-detail-icon" aria-hidden="true">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none">
+                <path d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z" fill="#CE1B22"/>
+              </svg>
+            </div>
+            <div>
+              <p class="office-detail-label">Phone Numbers</p>
+              <div class="office-phones">
+                <a href="tel:+18767581909" class="office-phone">
+                  <span class="phone-num">(876) 758-1909</span>
+                </a>
+                <a href="tel:+18767584621" class="office-phone">
+                  <span class="phone-num">(876) 758-4621</span>
+                </a>
+                <a href="tel:+18767585249" class="office-phone">
+                  <span class="phone-num">(876) 758-5249</span>
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <div class="office-detail">
+            <div class="office-detail-icon" aria-hidden="true">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none">
+                <circle cx="12" cy="12" r="9" stroke="#CE1B22" stroke-width="1.5"/>
+                <path d="M12 7v5l3 3" stroke="#CE1B22" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </div>
+            <div>
+              <p class="office-detail-label">Office Hours</p>
+              <p class="office-hours">Monday – Friday: 8:00 AM – 5:00 PM<br />Saturday: By appointment</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- St. Kitts office -->
+        <div class="office-card office-card--stkitts">
+          <div class="office-card-header">
+            <div class="office-flag">
+              <svg width="36" height="24" viewBox="0 0 36 24" fill="none" aria-hidden="true">
+                <rect width="36" height="24" rx="2" fill="#009E60"/>
+                <path d="M0 24L36 0" stroke="#FFD100" stroke-width="7"/>
+                <path d="M0 24L36 0" stroke="#000000" stroke-width="4"/>
+                <path d="M0 0h36v10L0 24V0z" fill="#009E60"/>
+                <path d="M0 14L36 14v10H0V14z" fill="#CE1126"/>
+                <circle cx="13" cy="9" r="2.5" fill="#F8F9FA"/>
+                <circle cx="23" cy="15" r="2.5" fill="#F8F9FA"/>
+              </svg>
+            </div>
+            <div>
+              <h3 class="office-title">St. Kitts Office</h3>
+              <span class="office-subtitle">Basseterre, St. Kitts &amp; Nevis</span>
+            </div>
+          </div>
+
+          <div class="office-detail">
+            <div class="office-detail-icon" aria-hidden="true">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none">
+                <path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z" fill="#CE1B22"/>
+              </svg>
+            </div>
+            <div>
+              <p class="office-detail-label">Address</p>
+              <address class="office-address">
+                South Independence Square Street<br />Basseterre, St. Kitts
+              </address>
+            </div>
+          </div>
+
+          <div class="office-detail">
+            <div class="office-detail-icon" aria-hidden="true">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none">
+                <path d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z" fill="#CE1B22"/>
+              </svg>
+            </div>
+            <div>
+              <p class="office-detail-label">Phone Number</p>
+              <div class="office-phones">
+                <a href="tel:+18694651603" class="office-phone">
+                  <span class="phone-num">(869) 465-1603</span>
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <div class="office-detail">
+            <div class="office-detail-icon" aria-hidden="true">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none">
+                <circle cx="12" cy="12" r="9" stroke="#CE1B22" stroke-width="1.5"/>
+                <path d="M12 7v5l3 3" stroke="#CE1B22" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </div>
+            <div>
+              <p class="office-detail-label">Office Hours</p>
+              <p class="office-hours">Monday – Friday: 8:00 AM – 5:00 PM<br />Saturday: By appointment</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Emergency / after-hours -->
+        <div class="emergency-note">
+          <div class="emergency-icon" aria-hidden="true">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
+              <path d="M12 9v4m0 4h.01M10.29 3.86L1.82 18a2 2 0 001.71 3h16.94a2 2 0 001.71-3L13.71 3.86a2 2 0 00-3.42 0z" stroke="#CE1B22" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </div>
+          <div>
+            <h4 class="emergency-title">Emergency / After-Hours Support</h4>
+            <p class="emergency-desc">
+              For urgent security system issues outside office hours, please call our main Jamaica
+              number at <a href="tel:+18767581909">(876) 758-1909</a> and follow the prompts for
+              emergency technical support.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================
+       MAP PLACEHOLDER
+       ========================================== -->
+  <section class="map-section" aria-labelledby="map-h">
+    <div class="container">
+      <div class="map-header">
+        <span class="section-label">FIND US</span>
+        <h2 class="map-title" id="map-h">Our Locations</h2>
+      </div>
+
+      <div class="maps-grid">
+        <!-- Jamaica map placeholder -->
+        <div class="map-embed-wrap">
+          <div class="map-embed-label">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+              <path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z" fill="#CE1B22"/>
+            </svg>
+            Kingston, Jamaica — 5 Sundown Crescent
+          </div>
+          <div class="map-embed-container">
+            <iframe
+              title="Video-Access Security Solutions — Jamaica Office Location"
+              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3793.4!2d-76.7936!3d17.9967!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zS2luZ3N0b24gMTAsIEphbWFpY2E!5e0!3m2!1sen!2s!4v1"
+              width="100%"
+              height="100%"
+              style="border:0;"
+              allowfullscreen=""
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade"
+            ></iframe>
+          </div>
+        </div>
+
+        <!-- St. Kitts map placeholder -->
+        <div class="map-embed-wrap">
+          <div class="map-embed-label">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+              <path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z" fill="#423795"/>
+            </svg>
+            Basseterre, St. Kitts — South Independence Square Street
+          </div>
+          <div class="map-embed-container">
+            <iframe
+              title="Video-Access Security Solutions — St. Kitts Office Location"
+              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3793.4!2d-62.7261!3d17.2948!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zQmFzc2V0ZXJyZSwgU3QuIEtpdHRz!5e0!3m2!1sen!2s!4v1"
+              width="100%"
+              height="100%"
+              style="border:0;"
+              allowfullscreen=""
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade"
+            ></iframe>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <Footer />
+</Layout>
+
+<style>
+  /* PAGE HERO */
+  .page-hero {
+    position: relative;
+    padding-top: 140px;
+    padding-bottom: 5rem;
+    background-color: var(--color-dark);
+    overflow: hidden;
+  }
+
+  .page-hero-hex {
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+  }
+
+  .page-hero-scan {
+    position: absolute;
+    left: 0;
+    right: 0;
+    height: 2px;
+    background: linear-gradient(90deg, transparent 0%, rgba(206, 27, 34, 0.7) 50%, transparent 100%);
+    animation: scanline 4s linear infinite;
+    pointer-events: none;
+    z-index: 2;
+  }
+
+  @keyframes scanline {
+    0% { top: 0; opacity: 0; }
+    5% { opacity: 1; }
+    95% { opacity: 1; }
+    100% { top: 100%; opacity: 0; }
+  }
+
+  .page-hero-inner {
+    position: relative;
+    z-index: 3;
+  }
+
+  .page-hero-title {
+    font-family: var(--font-display);
+    font-size: clamp(3.5rem, 10vw, 8rem);
+    font-weight: 700;
+    text-transform: uppercase;
+    color: var(--color-white);
+    line-height: 0.9;
+    margin-block: 0.75rem 1.25rem;
+  }
+
+  .page-hero-sub {
+    font-size: 1.1rem;
+    color: var(--color-silver);
+    max-width: 52ch;
+    line-height: 1.7;
+    margin-bottom: 2.5rem;
+  }
+
+  /* Hero phone numbers */
+  .hero-phones {
+    display: flex;
+    align-items: center;
+    gap: 2.5rem;
+    flex-wrap: wrap;
+  }
+
+  .hero-phone-group {
+    display: flex;
+    flex-direction: column;
+    gap: 0.25rem;
+  }
+
+  .hero-phone-country {
+    font-family: var(--font-mono);
+    font-size: 0.65rem;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    color: var(--color-silver);
+    opacity: 0.7;
+  }
+
+  .hero-phone-num {
+    font-family: var(--font-display);
+    font-size: 1.6rem;
+    font-weight: 700;
+    color: var(--color-white);
+    text-decoration: none;
+    letter-spacing: 0.02em;
+    transition: color var(--transition-base);
+  }
+
+  .hero-phone-num:hover {
+    color: var(--color-red);
+  }
+
+  .hero-phone-divider {
+    width: 1px;
+    height: 40px;
+    background-color: rgba(160, 170, 180, 0.2);
+  }
+
+  /* CONTACT MAIN */
+  .contact-main {
+    background-color: var(--color-light);
+    padding-block: var(--section-pad);
+  }
+
+  .contact-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 5rem;
+    align-items: start;
+  }
+
+  .contact-section-title {
+    font-family: var(--font-display);
+    font-size: clamp(1.6rem, 3.5vw, 2.4rem);
+    font-weight: 700;
+    text-transform: uppercase;
+    color: var(--color-dark);
+    line-height: 1.1;
+    margin-block: 0.5rem 0.75rem;
+  }
+
+  .contact-intro {
+    font-size: 0.95rem;
+    color: #4a5060;
+    line-height: 1.75;
+    margin-bottom: 2rem;
+  }
+
+  /* FORM */
+  .contact-form {
+    display: flex;
+    flex-direction: column;
+    gap: 1.25rem;
+  }
+
+  .form-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1rem;
+  }
+
+  .form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 0.4rem;
+  }
+
+  .form-label {
+    font-family: var(--font-mono);
+    font-size: 0.7rem;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: #3a3f4a;
+    font-weight: 500;
+  }
+
+  .form-required {
+    color: var(--color-red);
+  }
+
+  .form-input {
+    width: 100%;
+    padding: 0.75rem 1rem;
+    background-color: var(--color-white);
+    border: 1.5px solid rgba(66, 55, 149, 0.2);
+    border-radius: 2px;
+    font-family: var(--font-body);
+    font-size: 0.9rem;
+    color: var(--color-dark);
+    transition:
+      border-color var(--transition-base),
+      box-shadow var(--transition-base);
+    outline: none;
+  }
+
+  .form-input::placeholder {
+    color: #a0aab4;
+  }
+
+  .form-input:focus {
+    border-color: var(--color-purple);
+    box-shadow: 0 0 0 3px rgba(66, 55, 149, 0.12);
+  }
+
+  .form-select {
+    appearance: none;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8'%3E%3Cpath d='M1 1l5 5 5-5' stroke='%23423795' stroke-width='1.5' stroke-linecap='round' stroke-linejoin='round' fill='none'/%3E%3C/svg%3E");
+    background-repeat: no-repeat;
+    background-position: right 1rem center;
+    padding-right: 2.5rem;
+    cursor: pointer;
+  }
+
+  .form-textarea {
+    resize: vertical;
+    min-height: 120px;
+  }
+
+  /* Checkboxes */
+  .form-checkboxes {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 0.6rem;
+  }
+
+  .checkbox-label {
+    display: flex;
+    align-items: center;
+    gap: 0.6rem;
+    font-size: 0.875rem;
+    color: #3a3f4a;
+    cursor: pointer;
+    padding: 0.5rem 0.75rem;
+    border: 1.5px solid rgba(66, 55, 149, 0.15);
+    border-radius: 2px;
+    background: var(--color-white);
+    transition:
+      border-color var(--transition-base),
+      background-color var(--transition-base);
+  }
+
+  .checkbox-label:hover {
+    border-color: var(--color-purple);
+    background-color: rgba(66, 55, 149, 0.04);
+  }
+
+  .form-checkbox {
+    position: absolute;
+    opacity: 0;
+    width: 0;
+    height: 0;
+  }
+
+  .checkbox-custom {
+    width: 16px;
+    height: 16px;
+    border: 2px solid rgba(66, 55, 149, 0.35);
+    border-radius: 2px;
+    background: transparent;
+    flex-shrink: 0;
+    position: relative;
+    transition:
+      background-color var(--transition-base),
+      border-color var(--transition-base);
+  }
+
+  .form-checkbox:checked + .checkbox-custom {
+    background-color: var(--color-purple);
+    border-color: var(--color-purple);
+  }
+
+  .form-checkbox:checked + .checkbox-custom::after {
+    content: "";
+    position: absolute;
+    top: 1px;
+    left: 3px;
+    width: 6px;
+    height: 9px;
+    border: 2px solid white;
+    border-top: none;
+    border-left: none;
+    transform: rotate(45deg);
+  }
+
+  .form-submit {
+    padding: 0.9rem 2.5rem;
+    font-size: 1rem;
+    align-self: flex-start;
+  }
+
+  .form-note {
+    display: flex;
+    align-items: flex-start;
+    gap: 0.5rem;
+    font-size: 0.78rem;
+    color: #6a7080;
+    line-height: 1.6;
+  }
+
+  /* CONTACT DETAILS */
+  .office-card {
+    background-color: var(--color-white);
+    border-radius: 2px;
+    padding: 1.75rem;
+    margin-bottom: 1.25rem;
+    border-top: 3px solid var(--color-purple);
+    box-shadow: 0 2px 16px rgba(0, 0, 0, 0.06);
+  }
+
+  .office-card--stkitts {
+    border-top-color: var(--color-red);
+  }
+
+  .office-card-header {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    margin-bottom: 1.5rem;
+    padding-bottom: 1.25rem;
+    border-bottom: 1px solid rgba(66, 55, 149, 0.1);
+  }
+
+  .office-flag {
+    border-radius: 3px;
+    overflow: hidden;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.15);
+    flex-shrink: 0;
+  }
+
+  .office-title {
+    font-family: var(--font-display);
+    font-size: 1.15rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    color: var(--color-dark);
+  }
+
+  .office-subtitle {
+    font-family: var(--font-mono);
+    font-size: 0.65rem;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: #6a7080;
+  }
+
+  .office-detail {
+    display: flex;
+    align-items: flex-start;
+    gap: 0.85rem;
+    margin-bottom: 1.25rem;
+  }
+
+  .office-detail:last-child {
+    margin-bottom: 0;
+  }
+
+  .office-detail-icon {
+    width: 32px;
+    height: 32px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: rgba(206, 27, 34, 0.08);
+    border-radius: 50%;
+    flex-shrink: 0;
+  }
+
+  .office-detail-label {
+    font-family: var(--font-mono);
+    font-size: 0.65rem;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: #6a7080;
+    margin-bottom: 0.35rem;
+  }
+
+  .office-address {
+    font-style: normal;
+    font-size: 0.9rem;
+    color: var(--color-dark);
+    line-height: 1.6;
+  }
+
+  .office-phones {
+    display: flex;
+    flex-direction: column;
+    gap: 0.3rem;
+  }
+
+  .office-phone {
+    display: flex;
+    align-items: center;
+    gap: 0.4rem;
+    text-decoration: none;
+    transition: color var(--transition-base);
+  }
+
+  .phone-num {
+    font-family: var(--font-mono);
+    font-size: 1rem;
+    font-weight: 500;
+    color: var(--color-dark);
+    transition: color var(--transition-base);
+  }
+
+  .office-phone:hover .phone-num {
+    color: var(--color-red);
+  }
+
+  .office-hours {
+    font-size: 0.875rem;
+    color: var(--color-dark);
+    line-height: 1.6;
+  }
+
+  /* Emergency note */
+  .emergency-note {
+    background-color: rgba(206, 27, 34, 0.06);
+    border: 1px solid rgba(206, 27, 34, 0.2);
+    border-radius: 2px;
+    padding: 1.25rem;
+    display: flex;
+    gap: 0.85rem;
+    align-items: flex-start;
+  }
+
+  .emergency-icon {
+    flex-shrink: 0;
+    margin-top: 2px;
+  }
+
+  .emergency-title {
+    font-family: var(--font-display);
+    font-size: 0.9rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    color: var(--color-dark);
+    margin-bottom: 0.4rem;
+  }
+
+  .emergency-desc {
+    font-size: 0.85rem;
+    color: #4a5060;
+    line-height: 1.65;
+  }
+
+  .emergency-desc a {
+    color: var(--color-red);
+    font-weight: 600;
+    text-decoration: none;
+  }
+
+  .emergency-desc a:hover {
+    text-decoration: underline;
+  }
+
+  /* MAP SECTION */
+  .map-section {
+    background-color: var(--color-dark);
+    padding-block: var(--section-pad);
+  }
+
+  .map-header {
+    margin-bottom: 2.5rem;
+  }
+
+  .map-title {
+    font-family: var(--font-display);
+    font-size: clamp(1.6rem, 3.5vw, 2.5rem);
+    font-weight: 700;
+    text-transform: uppercase;
+    color: var(--color-white);
+    margin-top: 0.5rem;
+  }
+
+  .maps-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1.5rem;
+  }
+
+  .map-embed-wrap {
+    display: flex;
+    flex-direction: column;
+    gap: 0.75rem;
+  }
+
+  .map-embed-label {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    font-family: var(--font-mono);
+    font-size: 0.75rem;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: var(--color-silver);
+  }
+
+  .map-embed-container {
+    height: 340px;
+    border-radius: 2px;
+    overflow: hidden;
+    border: 1px solid rgba(66, 55, 149, 0.2);
+    background-color: var(--color-slate);
+  }
+
+  .map-embed-container iframe {
+    filter: grayscale(0.3) contrast(1.05);
+  }
+
+  /* RESPONSIVE */
+  @media (max-width: 1024px) {
+    .contact-grid {
+      grid-template-columns: 1fr;
+      gap: 4rem;
+    }
+  }
+
+  @media (max-width: 768px) {
+    .form-row {
+      grid-template-columns: 1fr;
+    }
+
+    .form-checkboxes {
+      grid-template-columns: 1fr;
+    }
+
+    .maps-grid {
+      grid-template-columns: 1fr;
+    }
+
+    .hero-phones {
+      flex-direction: column;
+      align-items: flex-start;
+      gap: 1.5rem;
+    }
+
+    .hero-phone-divider {
+      display: none;
+    }
+  }
+</style>

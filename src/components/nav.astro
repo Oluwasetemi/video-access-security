@@ -1,0 +1,353 @@
+---
+const navLinks = [
+  { label: "Home", href: "/" },
+  { label: "Services", href: "/services" },
+  { label: "About", href: "/about" },
+  { label: "Contact", href: "/contact" },
+];
+
+const currentPath = Astro.url.pathname;
+---
+
+<header class="site-header" id="site-header">
+  <!-- CSS-only mobile menu toggle -->
+  <input type="checkbox" id="nav-toggle" class="nav-toggle-input" aria-hidden="true" />
+
+  <div class="container header-inner">
+    <!-- Logo -->
+    <a href="/" class="logo" aria-label="Video-Access Security Solutions home">
+      <!-- Shield / Camera inline SVG -->
+      <svg
+        class="logo-icon"
+        width="36"
+        height="36"
+        viewBox="0 0 36 36"
+        fill="none"
+        xmlns="http://www.w3.org/2000/svg"
+        aria-hidden="true"
+      >
+        <!-- Shield base -->
+        <path
+          d="M18 2L4 8v10c0 8.5 5.9 16.5 14 18.7C26.1 34.5 32 26.5 32 18V8L18 2z"
+          fill="#423795"
+          stroke="#CE1B22"
+          stroke-width="1.5"
+        />
+        <!-- Camera lens circle -->
+        <circle cx="18" cy="18" r="5.5" fill="none" stroke="#F8F9FA" stroke-width="1.8" />
+        <!-- Camera lens inner -->
+        <circle cx="18" cy="18" r="2.5" fill="#CE1B22" />
+        <!-- Camera body hint -->
+        <rect x="11" y="13" width="14" height="10" rx="2" fill="none" stroke="#F8F9FA" stroke-width="1.2" />
+        <!-- Scan line on shield -->
+        <line x1="8" y1="18" x2="28" y2="18" stroke="#CE1B22" stroke-width="0.8" opacity="0.5" />
+      </svg>
+      <span class="logo-text">
+        <span class="logo-primary">VIDEO-ACCESS</span>
+        <span class="logo-sub">SECURITY SOLUTIONS LTD</span>
+      </span>
+    </a>
+
+    <!-- Desktop Nav -->
+    <nav class="desktop-nav" aria-label="Main navigation">
+      <ul class="nav-list">
+        {
+          navLinks.map((link) => (
+            <li>
+              <a
+                href={link.href}
+                class:list={["nav-link", { active: currentPath === link.href || (link.href !== "/" && currentPath.startsWith(link.href)) }]}
+              >
+                {link.label}
+              </a>
+            </li>
+          ))
+        }
+      </ul>
+      <a href="/contact" class="btn btn-red nav-cta">Get a Quote</a>
+    </nav>
+
+    <!-- Hamburger label -->
+    <label for="nav-toggle" class="hamburger" aria-label="Toggle navigation">
+      <span class="hamburger-bar"></span>
+      <span class="hamburger-bar"></span>
+      <span class="hamburger-bar"></span>
+    </label>
+  </div>
+
+  <!-- Mobile Nav Drawer -->
+  <nav class="mobile-nav" aria-label="Mobile navigation">
+    <ul class="mobile-nav-list">
+      {
+        navLinks.map((link) => (
+          <li>
+            <a
+              href={link.href}
+              class:list={["mobile-nav-link", { active: currentPath === link.href }]}
+            >
+              {link.label}
+            </a>
+          </li>
+        ))
+      }
+      <li>
+        <a href="/contact" class="btn btn-red mobile-cta">Get a Quote</a>
+      </li>
+    </ul>
+  </nav>
+</header>
+
+<script>
+  const header = document.getElementById("site-header");
+
+  function handleScroll() {
+    if (window.scrollY > 60) {
+      header?.classList.add("scrolled");
+    } else {
+      header?.classList.remove("scrolled");
+    }
+  }
+
+  window.addEventListener("scroll", handleScroll, { passive: true });
+  handleScroll();
+
+  // Close mobile nav on link click
+  document.querySelectorAll(".mobile-nav-link, .mobile-cta").forEach((link) => {
+    link.addEventListener("click", () => {
+      const toggle = document.getElementById("nav-toggle") as HTMLInputElement;
+      if (toggle) toggle.checked = false;
+    });
+  });
+</script>
+
+<style>
+  /* =============================================
+     HEADER BASE
+     ============================================= */
+  .site-header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    z-index: 100;
+    transition: background-color var(--transition-base), box-shadow var(--transition-base);
+  }
+
+  .site-header.scrolled {
+    background-color: rgba(15, 18, 24, 0.97);
+    box-shadow: 0 2px 20px rgba(0, 0, 0, 0.5);
+    backdrop-filter: blur(10px);
+  }
+
+  .header-inner {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    height: 72px;
+    gap: 2rem;
+  }
+
+  /* =============================================
+     LOGO
+     ============================================= */
+  .logo {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    text-decoration: none;
+    flex-shrink: 0;
+  }
+
+  .logo-icon {
+    flex-shrink: 0;
+    filter: drop-shadow(0 0 6px rgba(206, 27, 34, 0.4));
+  }
+
+  .logo-text {
+    display: flex;
+    flex-direction: column;
+    line-height: 1.15;
+  }
+
+  .logo-primary {
+    font-family: var(--font-display);
+    font-size: 1.35rem;
+    font-weight: 700;
+    letter-spacing: 0.05em;
+    color: var(--color-white);
+  }
+
+  .logo-sub {
+    font-family: var(--font-mono);
+    font-size: 0.5rem;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    color: var(--color-silver);
+  }
+
+  /* =============================================
+     DESKTOP NAV
+     ============================================= */
+  .desktop-nav {
+    display: flex;
+    align-items: center;
+    gap: 2.5rem;
+  }
+
+  .nav-list {
+    display: flex;
+    align-items: center;
+    gap: 0.25rem;
+  }
+
+  .nav-link {
+    position: relative;
+    font-family: var(--font-display);
+    font-size: 0.95rem;
+    font-weight: 600;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    color: var(--color-silver);
+    padding: 0.4rem 0.75rem;
+    transition: color var(--transition-base);
+  }
+
+  .nav-link::after {
+    content: "";
+    position: absolute;
+    bottom: -2px;
+    left: 0.75rem;
+    right: 0.75rem;
+    height: 2px;
+    background-color: var(--color-red);
+    transform: scaleX(0);
+    transform-origin: left;
+    transition: transform var(--transition-base);
+  }
+
+  .nav-link:hover {
+    color: var(--color-white);
+  }
+
+  .nav-link:hover::after,
+  .nav-link.active::after {
+    transform: scaleX(1);
+  }
+
+  .nav-link.active {
+    color: var(--color-white);
+  }
+
+  .nav-cta {
+    font-size: 0.85rem;
+    padding: 0.55rem 1.25rem;
+  }
+
+  /* =============================================
+     HAMBURGER
+     ============================================= */
+  .nav-toggle-input {
+    display: none;
+  }
+
+  .hamburger {
+    display: none;
+    flex-direction: column;
+    justify-content: center;
+    gap: 5px;
+    width: 36px;
+    height: 36px;
+    cursor: pointer;
+    padding: 4px;
+  }
+
+  .hamburger-bar {
+    display: block;
+    width: 100%;
+    height: 2px;
+    background-color: var(--color-white);
+    border-radius: 2px;
+    transition:
+      transform var(--transition-base),
+      opacity var(--transition-base);
+  }
+
+  /* Animate hamburger when checked */
+  .nav-toggle-input:checked ~ .container .hamburger .hamburger-bar:nth-child(1) {
+    transform: translateY(7px) rotate(45deg);
+  }
+
+  .nav-toggle-input:checked ~ .container .hamburger .hamburger-bar:nth-child(2) {
+    opacity: 0;
+    transform: scaleX(0);
+  }
+
+  .nav-toggle-input:checked ~ .container .hamburger .hamburger-bar:nth-child(3) {
+    transform: translateY(-7px) rotate(-45deg);
+  }
+
+  /* =============================================
+     MOBILE NAV DRAWER
+     ============================================= */
+  .mobile-nav {
+    display: none;
+    max-height: 0;
+    overflow: hidden;
+    background-color: var(--color-slate);
+    border-top: 1px solid rgba(66, 55, 149, 0.3);
+    transition: max-height 0.35s ease;
+  }
+
+  .nav-toggle-input:checked ~ .mobile-nav {
+    max-height: 400px;
+  }
+
+  .mobile-nav-list {
+    display: flex;
+    flex-direction: column;
+    padding: 1rem 0 1.5rem;
+  }
+
+  .mobile-nav-link {
+    display: block;
+    font-family: var(--font-display);
+    font-size: 1.1rem;
+    font-weight: 600;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    color: var(--color-silver);
+    padding: 0.85rem clamp(1.25rem, 4vw, 2.5rem);
+    transition: color var(--transition-base), background-color var(--transition-base);
+    border-left: 3px solid transparent;
+  }
+
+  .mobile-nav-link:hover,
+  .mobile-nav-link.active {
+    color: var(--color-white);
+    background-color: rgba(66, 55, 149, 0.12);
+    border-left-color: var(--color-red);
+  }
+
+  .mobile-cta {
+    margin: 1rem clamp(1.25rem, 4vw, 2.5rem) 0;
+    align-self: flex-start;
+    font-size: 0.9rem;
+  }
+
+  /* =============================================
+     RESPONSIVE
+     ============================================= */
+  @media (max-width: 768px) {
+    .desktop-nav {
+      display: none;
+    }
+
+    .hamburger {
+      display: flex;
+    }
+
+    .mobile-nav {
+      display: block;
+    }
+  }
+</style>

@@ -1,0 +1,831 @@
+---
+import Layout from "../layouts/Layout.astro";
+import Nav from "../components/nav.astro";
+import Footer from "../components/footer.astro";
+---
+
+<Layout
+  title="Services"
+  description="Explore Video-Access Security Solutions Ltd's full range of electronic security services: CCTV, automated barriers, biometric access control, and fire alarm systems."
+>
+  <Nav />
+
+  <!-- ==========================================
+       PAGE HERO
+       ========================================== -->
+  <section class="page-hero" aria-label="Services page hero">
+    <div class="page-hero-scan" aria-hidden="true"></div>
+    <div class="page-hero-hex" aria-hidden="true">
+      <svg width="100%" height="100%" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid slice">
+        <defs>
+          <pattern id="hexgrid3" x="0" y="0" width="60" height="69.28" patternUnits="userSpaceOnUse">
+            <polygon points="30,0 55,14.43 55,43.3 30,57.74 5,43.3 5,14.43" fill="none" stroke="#F8F9FA" stroke-width="0.6"/>
+            <polygon points="60,34.64 85,49.07 85,77.94 60,92.38 35,77.94 35,49.07" fill="none" stroke="#F8F9FA" stroke-width="0.6"/>
+            <polygon points="0,34.64 25,49.07 25,77.94 0,92.38 -25,77.94 -25,49.07" fill="none" stroke="#F8F9FA" stroke-width="0.6"/>
+          </pattern>
+        </defs>
+        <rect width="100%" height="100%" fill="url(#hexgrid3)" opacity="0.05" />
+      </svg>
+    </div>
+    <div class="container page-hero-inner">
+      <span class="section-label">WHAT WE OFFER</span>
+      <h1 class="page-hero-title">OUR SERVICES</h1>
+      <p class="page-hero-sub">
+        End-to-end electronic security solutions designed for the Caribbean. Professional installation,
+        ongoing support, and systems that scale with your needs.
+      </p>
+    </div>
+  </section>
+
+  <!-- ==========================================
+       SERVICES OVERVIEW NAV
+       ========================================== -->
+  <nav class="service-nav" aria-label="Jump to service">
+    <div class="container service-nav-inner">
+      <a href="#cctv" class="service-nav-link">
+        <svg width="18" height="18" viewBox="0 0 40 40" fill="none" aria-hidden="true">
+          <rect x="4" y="14" width="22" height="12" rx="2" fill="none" stroke="currentColor" stroke-width="1.5"/>
+          <path d="M26 17l10-5v16l-10-5v-6z" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/>
+        </svg>
+        CCTV Solutions
+      </a>
+      <a href="#barriers" class="service-nav-link">
+        <svg width="18" height="18" viewBox="0 0 40 40" fill="none" aria-hidden="true">
+          <rect x="4" y="6" width="4" height="28" rx="1" fill="none" stroke="currentColor" stroke-width="1.5"/>
+          <rect x="8" y="14" width="22" height="4" rx="2" fill="none" stroke="currentColor" stroke-width="1.5"/>
+        </svg>
+        Barrier Systems
+      </a>
+      <a href="#access" class="service-nav-link">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+          <path d="M12 11c-1.5 0-3 1.5-3 3s1.5 3 3 3 3-1.5 3-3-1.5-3-3-3z" stroke="currentColor" stroke-width="1.5"/>
+          <path d="M12 4c-5 0-9 3.5-9 8M12 4c5 0 9 3.5 9 8" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+        </svg>
+        Access Control
+      </a>
+      <a href="#fire" class="service-nav-link">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+          <path d="M12 2c-4 4-5 8-2 11-2-1-3-3-2-5C5 11 4 15 7 18c1 2 3 3 5 3s4-1 5-3c3-3 2-7-1-10 0 3-2 4-3 4 2-3 1-6-1-8z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/>
+        </svg>
+        Fire Alarm
+      </a>
+    </div>
+  </nav>
+
+  <!-- ==========================================
+       SERVICE 1: CCTV
+       ========================================== -->
+  <section class="service-detail" id="cctv" aria-labelledby="cctv-h">
+    <div class="container service-detail-inner">
+      <div class="service-detail-icon-col">
+        <div class="service-big-icon">
+          <svg width="80" height="80" viewBox="0 0 80 80" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <circle cx="40" cy="40" r="38" fill="rgba(66,55,149,0.1)" stroke="#423795" stroke-width="1.5"/>
+            <rect x="12" y="28" width="38" height="24" rx="4" fill="#1E2530" stroke="#423795" stroke-width="2"/>
+            <circle cx="31" cy="40" r="9" fill="#0F1218" stroke="#CE1B22" stroke-width="2"/>
+            <circle cx="31" cy="40" r="5" fill="#423795"/>
+            <circle cx="31" cy="40" r="2" fill="#CE1B22"/>
+            <path d="M50 33l18-8v30L50 47V33z" fill="#1E2530" stroke="#423795" stroke-width="1.5" stroke-linejoin="round"/>
+            <rect x="33" y="18" width="7" height="12" rx="2" fill="#1E2530" stroke="#423795" stroke-width="1.5"/>
+            <circle cx="44" cy="29" r="2" fill="#CE1B22" opacity="0.9"/>
+            <line x1="10" y1="40" x2="5" y2="40" stroke="#CE1B22" stroke-width="1.2" stroke-dasharray="2 2"/>
+            <line x1="70" y1="40" x2="75" y2="40" stroke="#CE1B22" stroke-width="1.2" stroke-dasharray="2 2"/>
+          </svg>
+        </div>
+        <div class="service-detail-features">
+          <h3 class="features-heading">System Features</h3>
+          <ul class="features-list">
+            <li>HD &amp; 4K IP cameras</li>
+            <li>Night vision / IR illumination</li>
+            <li>Pan-tilt-zoom (PTZ) options</li>
+            <li>NVR / DVR recording systems</li>
+            <li>Remote viewing via mobile app</li>
+            <li>Motion detection &amp; alerts</li>
+            <li>Weatherproof outdoor units</li>
+            <li>License plate recognition</li>
+            <li>AI-assisted intrusion detection</li>
+            <li>Cloud backup options</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="service-detail-content">
+        <span class="section-label">SERVICE 01</span>
+        <h2 id="cctv-h" class="service-detail-title">CCTV Solutions</h2>
+        <p class="service-detail-lead">
+          High-definition surveillance systems that give you full visibility over your property —
+          around the clock, from anywhere in the world.
+        </p>
+        <p class="service-detail-body">
+          Video-Access Security Solutions Ltd designs, supplies, and installs comprehensive closed-circuit
+          television (CCTV) systems for commercial and residential clients across Jamaica and St. Kitts.
+          Whether you need to monitor a single entry point or an entire multi-site campus, we have the
+          technology and expertise to deliver.
+        </p>
+        <p class="service-detail-body">
+          Our CCTV solutions range from cost-effective analogue HD systems to fully networked IP camera
+          installations. We work with leading brands to ensure image quality, reliability, and compatibility
+          with future upgrades. All systems are designed to meet your storage, resolution, and remote access
+          requirements.
+        </p>
+        <p class="service-detail-body">
+          Every installation includes professional camera placement planning, structured cabling, recording
+          infrastructure, and user training. We provide ongoing maintenance contracts to ensure your system
+          remains operational and up to date.
+        </p>
+
+        <div class="service-applications">
+          <h3 class="applications-title">Common Applications</h3>
+          <div class="applications-grid">
+            <div class="application-tag">Retail &amp; Shopping Centres</div>
+            <div class="application-tag">Office Buildings</div>
+            <div class="application-tag">Warehouses &amp; Logistics</div>
+            <div class="application-tag">Schools &amp; Universities</div>
+            <div class="application-tag">Hotels &amp; Hospitality</div>
+            <div class="application-tag">Government Facilities</div>
+            <div class="application-tag">Residential Complexes</div>
+            <div class="application-tag">Car Parks</div>
+          </div>
+        </div>
+
+        <a href="/contact" class="btn btn-purple">Get a CCTV Quote</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================
+       SERVICE 2: BARRIERS
+       ========================================== -->
+  <section class="service-detail service-detail--alt" id="barriers" aria-labelledby="barriers-h">
+    <div class="container service-detail-inner service-detail-inner--rev">
+      <div class="service-detail-icon-col">
+        <div class="service-big-icon service-big-icon--red">
+          <svg width="80" height="80" viewBox="0 0 80 80" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <circle cx="40" cy="40" r="38" fill="rgba(206,27,34,0.08)" stroke="#CE1B22" stroke-width="1.5"/>
+            <rect x="8" y="12" width="10" height="56" rx="3" fill="#1E2530" stroke="#423795" stroke-width="2"/>
+            <rect x="18" y="28" width="44" height="8" rx="3" fill="#CE1B22" stroke="#CE1B22" stroke-width="0.5"/>
+            <!-- Stripes on barrier -->
+            <rect x="24" y="28" width="4" height="8" fill="#F8F9FA" opacity="0.4"/>
+            <rect x="34" y="28" width="4" height="8" fill="#F8F9FA" opacity="0.4"/>
+            <rect x="44" y="28" width="4" height="8" fill="#F8F9FA" opacity="0.4"/>
+            <rect x="54" y="28" width="4" height="8" fill="#F8F9FA" opacity="0.4"/>
+            <!-- Control box -->
+            <rect x="6" y="38" width="14" height="10" rx="2" fill="#0F1218" stroke="#423795" stroke-width="1.2"/>
+            <circle cx="13" cy="43" r="2" fill="#CE1B22"/>
+            <!-- Ground -->
+            <line x1="4" y1="68" x2="76" y2="68" stroke="#A0AAB4" stroke-width="1.5" stroke-dasharray="4 3" opacity="0.4"/>
+          </svg>
+        </div>
+        <div class="service-detail-features">
+          <h3 class="features-heading">System Features</h3>
+          <ul class="features-list">
+            <li>Automatic boom barriers</li>
+            <li>Road blockers &amp; bollards</li>
+            <li>Card / ticket dispensers</li>
+            <li>Vehicle loop detectors</li>
+            <li>Intercom integration</li>
+            <li>Remote control operation</li>
+            <li>Emergency manual override</li>
+            <li>Number plate recognition</li>
+            <li>Anti-tailgate systems</li>
+            <li>24/7 technical support</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="service-detail-content">
+        <span class="section-label">SERVICE 02</span>
+        <h2 id="barriers-h" class="service-detail-title">Automated Barrier Systems</h2>
+        <p class="service-detail-lead">
+          Control vehicular access with precision. From car parks to secure compounds, our barrier
+          systems deliver reliable entry management.
+        </p>
+        <p class="service-detail-body">
+          Automated barrier systems are the front line of vehicular access control. Video-Access Security
+          Solutions Ltd provides a full range of automatic barriers, road blockers, and bollard systems
+          suited to any environment — from a small business car park to a high-security government facility.
+        </p>
+        <p class="service-detail-body">
+          Our systems integrate seamlessly with access control technology, enabling management by card,
+          code, key fob, or number plate recognition. When integrated with intercom and CCTV, they create
+          a complete perimeter security solution.
+        </p>
+        <p class="service-detail-body">
+          We supply robust units designed to withstand the Caribbean climate, with corrosion-resistant
+          hardware and electronics rated for high-humidity tropical environments. All installations include
+          safety features — vehicle sensors, manual overrides, and failsafe modes — as standard.
+        </p>
+
+        <div class="service-applications">
+          <h3 class="applications-title">Common Applications</h3>
+          <div class="applications-grid">
+            <div class="application-tag">Multi-storey Car Parks</div>
+            <div class="application-tag">Gated Communities</div>
+            <div class="application-tag">Corporate Campuses</div>
+            <div class="application-tag">Hotels &amp; Resorts</div>
+            <div class="application-tag">Hospitals</div>
+            <div class="application-tag">Government Offices</div>
+            <div class="application-tag">Industrial Sites</div>
+            <div class="application-tag">Border Crossings</div>
+          </div>
+        </div>
+
+        <a href="/contact" class="btn btn-purple">Get a Barrier Quote</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================
+       SERVICE 3: ACCESS CONTROL
+       ========================================== -->
+  <section class="service-detail" id="access" aria-labelledby="access-h">
+    <div class="container service-detail-inner">
+      <div class="service-detail-icon-col">
+        <div class="service-big-icon">
+          <svg width="80" height="80" viewBox="0 0 80 80" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <circle cx="40" cy="40" r="38" fill="rgba(66,55,149,0.1)" stroke="#423795" stroke-width="1.5"/>
+            <!-- Fingerprint -->
+            <path d="M40 18c-12.15 0-22 9.85-22 22 0 6.45 2.77 12.25 7.2 16.3" stroke="#A0AAB4" stroke-width="2" stroke-linecap="round" fill="none"/>
+            <path d="M40 23c-9.39 0-17 7.61-17 17 0 4.75 1.94 9.04 5.08 12.15" stroke="#A0AAB4" stroke-width="2" stroke-linecap="round" fill="none"/>
+            <path d="M40 28c-6.63 0-12 5.37-12 12 0 3.35 1.37 6.38 3.58 8.57" stroke="#CE1B22" stroke-width="2.2" stroke-linecap="round" fill="none"/>
+            <path d="M40 33c-3.87 0-7 3.13-7 7 0 1.93.78 3.67 2.05 4.94" stroke="#CE1B22" stroke-width="2.2" stroke-linecap="round" fill="none"/>
+            <circle cx="40" cy="40" r="3" fill="#423795"/>
+            <!-- Card -->
+            <rect x="50" y="12" width="24" height="16" rx="3" fill="#1E2530" stroke="#423795" stroke-width="1.5"/>
+            <rect x="52" y="15" width="8" height="5" rx="1.5" fill="#423795" opacity="0.7"/>
+            <line x1="52" y1="23" x2="72" y2="23" stroke="#A0AAB4" stroke-width="1" opacity="0.4"/>
+            <!-- Approved indicator -->
+            <circle cx="62" cy="66" r="8" fill="#423795"/>
+            <path d="M57.5 66l3 3 5-6" stroke="#F8F9FA" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </div>
+        <div class="service-detail-features">
+          <h3 class="features-heading">System Features</h3>
+          <ul class="features-list">
+            <li>Proximity card readers</li>
+            <li>PIN keypad access</li>
+            <li>Fingerprint recognition</li>
+            <li>Facial recognition</li>
+            <li>Palm vein scanning</li>
+            <li>Multi-door controllers</li>
+            <li>Time &amp; attendance tracking</li>
+            <li>Audit trail reporting</li>
+            <li>Visitor management</li>
+            <li>Anti-passback control</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="service-detail-content">
+        <span class="section-label">SERVICE 03</span>
+        <h2 id="access-h" class="service-detail-title">Card &amp; Biometric Access Control</h2>
+        <p class="service-detail-lead">
+          Know exactly who enters your premises, when, and where. Modern access control that
+          eliminates keys and creates a complete security audit trail.
+        </p>
+        <p class="service-detail-body">
+          Our access control solutions range from simple single-door proximity card systems to
+          enterprise-grade, multi-site biometric platforms. We implement systems using the latest
+          technology: proximity cards, smart cards, PIN keypads, fingerprint readers, facial recognition
+          terminals, and multi-factor authentication combinations.
+        </p>
+        <p class="service-detail-body">
+          Every system we install provides detailed access logging — who entered, which door, at what time.
+          This audit trail is invaluable for security investigations, compliance reporting, and workforce
+          management. We configure time-based access rules so only authorised personnel can access sensitive
+          zones during permitted hours.
+        </p>
+        <p class="service-detail-body">
+          Our systems integrate with CCTV and barrier solutions, creating a unified security platform.
+          Visitor management modules allow temporary, date-bound credentials to be issued and revoked without
+          physical key handover.
+        </p>
+
+        <div class="service-applications">
+          <h3 class="applications-title">Common Applications</h3>
+          <div class="applications-grid">
+            <div class="application-tag">Office &amp; Corporate</div>
+            <div class="application-tag">Data Centres</div>
+            <div class="application-tag">Banks &amp; Finance</div>
+            <div class="application-tag">Manufacturing</div>
+            <div class="application-tag">Healthcare</div>
+            <div class="application-tag">Educational Institutions</div>
+            <div class="application-tag">Server Rooms</div>
+            <div class="application-tag">Laboratories</div>
+          </div>
+        </div>
+
+        <a href="/contact" class="btn btn-purple">Get an Access Control Quote</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================
+       SERVICE 4: FIRE ALARM
+       ========================================== -->
+  <section class="service-detail service-detail--alt" id="fire" aria-labelledby="fire-h">
+    <div class="container service-detail-inner service-detail-inner--rev">
+      <div class="service-detail-icon-col">
+        <div class="service-big-icon service-big-icon--red">
+          <svg width="80" height="80" viewBox="0 0 80 80" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <circle cx="40" cy="40" r="38" fill="rgba(206,27,34,0.08)" stroke="#CE1B22" stroke-width="1.5"/>
+            <!-- Bell body -->
+            <path d="M40 14c-10 0-18 8-18 18v14l-4 8h44l-4-8V32c0-10-8-18-18-18z" fill="#1E2530" stroke="#423795" stroke-width="2"/>
+            <!-- Bell clapper -->
+            <rect x="36" y="54" width="8" height="8" rx="4" fill="#A0AAB4"/>
+            <!-- Alert badge -->
+            <circle cx="56" cy="20" r="9" fill="#CE1B22"/>
+            <path d="M56 14v7M56 23v1.5" stroke="#F8F9FA" stroke-width="2.5" stroke-linecap="round"/>
+            <!-- Sound waves -->
+            <path d="M14 30c-3 4-4 9-4 14" stroke="#423795" stroke-width="1.8" stroke-linecap="round" fill="none"/>
+            <path d="M9 26c-4 6-5 13-5 18" stroke="#CE1B22" stroke-width="1.2" stroke-linecap="round" fill="none" opacity="0.5"/>
+          </svg>
+        </div>
+        <div class="service-detail-features">
+          <h3 class="features-heading">System Features</h3>
+          <ul class="features-list">
+            <li>Addressable fire panels</li>
+            <li>Smoke detectors</li>
+            <li>Heat detectors</li>
+            <li>Manual call points</li>
+            <li>Sounder &amp; strobe alerts</li>
+            <li>Sprinkler integration</li>
+            <li>Remote monitoring</li>
+            <li>Zone management</li>
+            <li>Emergency evacuation voice</li>
+            <li>Annual service contracts</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="service-detail-content">
+        <span class="section-label">SERVICE 04</span>
+        <h2 id="fire-h" class="service-detail-title">Fire Alarm &amp; Notification</h2>
+        <p class="service-detail-lead">
+          Life-safety systems that detect fire early and alert occupants instantly. Compliance-ready
+          installations with ongoing maintenance support.
+        </p>
+        <p class="service-detail-body">
+          Fire protection is the most critical safety system in any building. Video-Access Security
+          Solutions Ltd designs and installs fire alarm systems that meet local regulatory requirements
+          and international life-safety standards — ensuring your premises are protected and compliant.
+        </p>
+        <p class="service-detail-body">
+          Our fire alarm solutions include intelligent addressable panels that pinpoint the exact location of
+          a detector in alarm. Integrated sounder and strobe devices ensure rapid evacuation, while remote
+          monitoring connections can automatically alert fire services and property owners.
+        </p>
+        <p class="service-detail-body">
+          We offer comprehensive annual servicing and maintenance contracts to keep systems compliant and
+          fully functional. Our engineers conduct periodic testing, battery replacement, detector cleaning,
+          and certification as required by insurance and regulatory bodies in Jamaica and St. Kitts.
+        </p>
+
+        <div class="service-applications">
+          <h3 class="applications-title">Common Applications</h3>
+          <div class="applications-grid">
+            <div class="application-tag">Commercial Buildings</div>
+            <div class="application-tag">Hotels &amp; Resorts</div>
+            <div class="application-tag">Schools &amp; Colleges</div>
+            <div class="application-tag">Warehouses</div>
+            <div class="application-tag">Hospitals &amp; Clinics</div>
+            <div class="application-tag">Retail Centres</div>
+            <div class="application-tag">Government Buildings</div>
+            <div class="application-tag">Residential Blocks</div>
+          </div>
+        </div>
+
+        <a href="/contact" class="btn btn-purple">Get a Fire Alarm Quote</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================
+       WHY CHOOSE US
+       ========================================== -->
+  <section class="why-us" aria-labelledby="why-h">
+    <div class="container">
+      <div class="why-header">
+        <span class="section-label">WHY CHOOSE US</span>
+        <h2 class="why-h" id="why-h">The Video-Access Difference</h2>
+        <p class="why-sub">
+          Every service we deliver is backed by these core commitments.
+        </p>
+      </div>
+
+      <div class="why-pillars">
+        <div class="pillar">
+          <div class="pillar-icon" aria-hidden="true">
+            <svg width="32" height="32" viewBox="0 0 32 32" fill="none">
+              <path d="M16 2L2 8v10c0 8 5.5 14.5 14 16.5C24.5 32.5 30 26 30 18V8L16 2z" fill="rgba(66,55,149,0.2)" stroke="#423795" stroke-width="1.5"/>
+              <path d="M10 16l4 4 8-8" stroke="#CE1B22" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </div>
+          <h3 class="pillar-title">Free Site Assessment</h3>
+          <p class="pillar-desc">We visit your premises at no cost, evaluate your security needs, and deliver a tailored recommendation.</p>
+        </div>
+        <div class="pillar">
+          <div class="pillar-icon" aria-hidden="true">
+            <svg width="32" height="32" viewBox="0 0 32 32" fill="none">
+              <circle cx="16" cy="16" r="13" fill="rgba(66,55,149,0.2)" stroke="#423795" stroke-width="1.5"/>
+              <path d="M16 8v8l5 3" stroke="#CE1B22" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </div>
+          <h3 class="pillar-title">24/7 Response</h3>
+          <p class="pillar-desc">Round-the-clock technical support and rapid on-site emergency response for all installed systems.</p>
+        </div>
+        <div class="pillar">
+          <div class="pillar-icon" aria-hidden="true">
+            <svg width="32" height="32" viewBox="0 0 32 32" fill="none">
+              <rect x="4" y="8" width="24" height="18" rx="2" fill="rgba(66,55,149,0.2)" stroke="#423795" stroke-width="1.5"/>
+              <path d="M10 8V6a6 6 0 0112 0v2" stroke="#423795" stroke-width="1.5" stroke-linecap="round"/>
+              <circle cx="16" cy="17" r="2.5" fill="#CE1B22"/>
+              <path d="M16 19.5v3" stroke="#CE1B22" stroke-width="1.5" stroke-linecap="round"/>
+            </svg>
+          </div>
+          <h3 class="pillar-title">Certified Installations</h3>
+          <p class="pillar-desc">All work is performed by factory-trained, certified engineers to manufacturer specifications.</p>
+        </div>
+        <div class="pillar">
+          <div class="pillar-icon" aria-hidden="true">
+            <svg width="32" height="32" viewBox="0 0 32 32" fill="none">
+              <path d="M4 16C4 9.37 9.37 4 16 4s12 5.37 12 12-5.37 12-12 12S4 22.63 4 16z" fill="rgba(66,55,149,0.2)" stroke="#423795" stroke-width="1.5"/>
+              <path d="M10 16h4M18 12l4 4-4 4" stroke="#CE1B22" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </div>
+          <h3 class="pillar-title">Scalable Solutions</h3>
+          <p class="pillar-desc">Systems designed to grow with your business. Add cameras, readers, or zones without replacing your infrastructure.</p>
+        </div>
+      </div>
+
+      <div class="why-cta-row">
+        <a href="/contact" class="btn btn-red">Request a Free Assessment</a>
+        <a href="/about" class="btn btn-outline">About Our Company</a>
+      </div>
+    </div>
+  </section>
+
+  <Footer />
+</Layout>
+
+<style>
+  /* PAGE HERO */
+  .page-hero {
+    position: relative;
+    padding-top: 140px;
+    padding-bottom: 5rem;
+    background-color: var(--color-dark);
+    overflow: hidden;
+  }
+
+  .page-hero-hex {
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+  }
+
+  .page-hero-scan {
+    position: absolute;
+    left: 0;
+    right: 0;
+    height: 2px;
+    background: linear-gradient(90deg, transparent 0%, rgba(206, 27, 34, 0.7) 50%, transparent 100%);
+    animation: scanline 4s linear infinite;
+    pointer-events: none;
+    z-index: 2;
+  }
+
+  @keyframes scanline {
+    0% { top: 0; opacity: 0; }
+    5% { opacity: 1; }
+    95% { opacity: 1; }
+    100% { top: 100%; opacity: 0; }
+  }
+
+  .page-hero-inner {
+    position: relative;
+    z-index: 3;
+  }
+
+  .page-hero-title {
+    font-family: var(--font-display);
+    font-size: clamp(3.5rem, 10vw, 8rem);
+    font-weight: 700;
+    text-transform: uppercase;
+    color: var(--color-white);
+    line-height: 0.9;
+    margin-block: 0.75rem 1.25rem;
+  }
+
+  .page-hero-sub {
+    font-size: 1.1rem;
+    color: var(--color-silver);
+    max-width: 55ch;
+    line-height: 1.7;
+  }
+
+  /* SERVICE NAV */
+  .service-nav {
+    background-color: var(--color-slate);
+    border-bottom: 1px solid rgba(66, 55, 149, 0.25);
+    position: sticky;
+    top: 72px;
+    z-index: 10;
+  }
+
+  .service-nav-inner {
+    display: flex;
+    gap: 0.25rem;
+    overflow-x: auto;
+    scrollbar-width: none;
+  }
+
+  .service-nav-inner::-webkit-scrollbar {
+    display: none;
+  }
+
+  .service-nav-link {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    font-family: var(--font-display);
+    font-size: 0.82rem;
+    font-weight: 700;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    color: var(--color-silver);
+    padding: 1rem 1.25rem;
+    white-space: nowrap;
+    border-bottom: 3px solid transparent;
+    transition: color var(--transition-base), border-color var(--transition-base);
+  }
+
+  .service-nav-link:hover {
+    color: var(--color-white);
+    border-bottom-color: var(--color-red);
+  }
+
+  /* SERVICE DETAIL SECTIONS */
+  .service-detail {
+    padding-block: var(--section-pad);
+    background-color: var(--color-dark);
+  }
+
+  .service-detail--alt {
+    background-color: var(--color-slate);
+  }
+
+  .service-detail-inner {
+    display: grid;
+    grid-template-columns: 320px 1fr;
+    gap: 5rem;
+    align-items: start;
+  }
+
+  .service-detail-inner--rev {
+    grid-template-columns: 1fr 320px;
+  }
+
+  .service-detail-inner--rev .service-detail-icon-col {
+    order: 2;
+  }
+
+  .service-detail-inner--rev .service-detail-content {
+    order: 1;
+  }
+
+  /* Icon col */
+  .service-big-icon {
+    width: 140px;
+    height: 140px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: rgba(66, 55, 149, 0.08);
+    border: 1px solid rgba(66, 55, 149, 0.2);
+    border-radius: 4px;
+    margin-bottom: 2rem;
+  }
+
+  .service-big-icon--red {
+    background-color: rgba(206, 27, 34, 0.06);
+    border-color: rgba(206, 27, 34, 0.2);
+  }
+
+  .features-heading {
+    font-family: var(--font-display);
+    font-size: 0.78rem;
+    font-weight: 700;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    color: var(--color-silver);
+    margin-bottom: 1rem;
+  }
+
+  .features-list {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+  }
+
+  .features-list li {
+    font-family: var(--font-mono);
+    font-size: 0.8rem;
+    color: var(--color-silver);
+    padding-left: 1.25rem;
+    position: relative;
+  }
+
+  .features-list li::before {
+    content: "▸";
+    position: absolute;
+    left: 0;
+    color: var(--color-purple);
+    font-size: 0.7rem;
+  }
+
+  /* Content col */
+  .service-detail-title {
+    font-family: var(--font-display);
+    font-size: clamp(2rem, 5vw, 3.5rem);
+    font-weight: 700;
+    text-transform: uppercase;
+    color: var(--color-white);
+    line-height: 1.05;
+    margin-block: 0.5rem 1.25rem;
+  }
+
+  .service-detail-lead {
+    font-size: 1.15rem;
+    color: var(--color-white);
+    font-weight: 500;
+    line-height: 1.65;
+    margin-bottom: 1.5rem;
+    opacity: 0.9;
+  }
+
+  .service-detail-body {
+    font-size: 0.95rem;
+    color: var(--color-silver);
+    line-height: 1.8;
+    margin-bottom: 1.1rem;
+  }
+
+  /* Applications */
+  .service-applications {
+    margin-block: 2rem;
+    padding: 1.5rem;
+    background-color: rgba(66, 55, 149, 0.07);
+    border-left: 3px solid var(--color-purple);
+    border-radius: 0 2px 2px 0;
+  }
+
+  .applications-title {
+    font-family: var(--font-mono);
+    font-size: 0.72rem;
+    letter-spacing: 0.15em;
+    text-transform: uppercase;
+    color: var(--color-silver);
+    margin-bottom: 1rem;
+  }
+
+  .applications-grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+  }
+
+  .application-tag {
+    font-family: var(--font-mono);
+    font-size: 0.72rem;
+    color: var(--color-silver);
+    border: 1px solid rgba(160, 170, 180, 0.2);
+    padding: 0.3rem 0.7rem;
+    border-radius: 2px;
+    transition: border-color var(--transition-base), color var(--transition-base);
+  }
+
+  .application-tag:hover {
+    border-color: var(--color-purple);
+    color: var(--color-white);
+  }
+
+  /* WHY US */
+  .why-us {
+    background-color: var(--color-dark);
+    padding-block: var(--section-pad);
+    border-top: 1px solid rgba(66, 55, 149, 0.2);
+  }
+
+  .why-header {
+    text-align: center;
+    margin-bottom: 3.5rem;
+  }
+
+  .why-header .section-label {
+    margin-bottom: 1rem;
+  }
+
+  .why-h {
+    font-family: var(--font-display);
+    font-size: clamp(2rem, 4.5vw, 3.2rem);
+    font-weight: 700;
+    text-transform: uppercase;
+    color: var(--color-white);
+    line-height: 1.1;
+    margin-bottom: 0.75rem;
+  }
+
+  .why-sub {
+    font-size: 1rem;
+    color: var(--color-silver);
+    max-width: 45ch;
+    margin-inline: auto;
+  }
+
+  .why-pillars {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 1.5rem;
+    margin-bottom: 3rem;
+  }
+
+  .pillar {
+    background-color: var(--color-slate);
+    padding: 2rem 1.5rem;
+    border-top: 3px solid var(--color-purple);
+    border-radius: 2px;
+    transition: transform var(--transition-base);
+  }
+
+  .pillar:hover {
+    transform: translateY(-3px);
+  }
+
+  .pillar-icon {
+    margin-bottom: 1.25rem;
+  }
+
+  .pillar-title {
+    font-family: var(--font-display);
+    font-size: 1.1rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    color: var(--color-white);
+    margin-bottom: 0.6rem;
+  }
+
+  .pillar-desc {
+    font-size: 0.85rem;
+    color: var(--color-silver);
+    line-height: 1.7;
+  }
+
+  .why-cta-row {
+    display: flex;
+    justify-content: center;
+    gap: 1rem;
+    flex-wrap: wrap;
+  }
+
+  /* RESPONSIVE */
+  @media (max-width: 1024px) {
+    .service-detail-inner,
+    .service-detail-inner--rev {
+      grid-template-columns: 1fr;
+    }
+
+    .service-detail-inner--rev .service-detail-icon-col,
+    .service-detail-inner--rev .service-detail-content {
+      order: unset;
+    }
+
+    .service-detail-inner--rev .service-detail-icon-col {
+      display: flex;
+      gap: 2rem;
+      align-items: flex-start;
+    }
+
+    .service-detail-inner .service-detail-icon-col {
+      display: flex;
+      gap: 2rem;
+      align-items: flex-start;
+    }
+
+    .why-pillars {
+      grid-template-columns: repeat(2, 1fr);
+    }
+  }
+
+  @media (max-width: 640px) {
+    .why-pillars {
+      grid-template-columns: 1fr;
+    }
+
+    .service-detail-inner .service-detail-icon-col,
+    .service-detail-inner--rev .service-detail-icon-col {
+      flex-direction: column;
+    }
+  }
+</style>

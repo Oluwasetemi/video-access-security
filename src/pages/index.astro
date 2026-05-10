@@ -1,17 +1,1181 @@
 ---
-
+import Layout from "../layouts/Layout.astro";
+import Nav from "../components/nav.astro";
+import Footer from "../components/footer.astro";
 ---
 
-<html lang="en">
-	<head>
-		<meta charset="utf-8" />
-		<link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-		<link rel="icon" href="/favicon.ico" />
-		<meta name="viewport" content="width=device-width" />
-		<meta name="generator" content={Astro.generator} />
-		<title>Astro</title>
-	</head>
-	<body>
-		<h1>Astro</h1>
-	</body>
-</html>
+<Layout
+  title="Home"
+  description="Video-Access Security Solutions Ltd — Full service electronic security company providing state of the art CCTV, access control, barrier systems, and fire alarm solutions across Jamaica and St. Kitts."
+>
+  <Nav />
+
+  <!-- ==========================================
+       HERO SECTION
+       ========================================== -->
+  <section class="hero" aria-label="Hero">
+    <!-- Hexagonal grid SVG overlay -->
+    <div class="hero-hex-overlay" aria-hidden="true">
+      <svg
+        width="100%"
+        height="100%"
+        xmlns="http://www.w3.org/2000/svg"
+        preserveAspectRatio="xMidYMid slice"
+      >
+        <defs>
+          <pattern id="hexgrid" x="0" y="0" width="60" height="69.28" patternUnits="userSpaceOnUse">
+            <!-- Row 1 -->
+            <polygon
+              points="30,0 55,14.43 55,43.3 30,57.74 5,43.3 5,14.43"
+              fill="none"
+              stroke="#F8F9FA"
+              stroke-width="0.6"
+            />
+            <!-- Row 2 offset -->
+            <polygon
+              points="60,34.64 85,49.07 85,77.94 60,92.38 35,77.94 35,49.07"
+              fill="none"
+              stroke="#F8F9FA"
+              stroke-width="0.6"
+            />
+            <polygon
+              points="0,34.64 25,49.07 25,77.94 0,92.38 -25,77.94 -25,49.07"
+              fill="none"
+              stroke="#F8F9FA"
+              stroke-width="0.6"
+            />
+          </pattern>
+        </defs>
+        <rect width="100%" height="100%" fill="url(#hexgrid)" opacity="0.055" />
+      </svg>
+    </div>
+
+    <!-- Animated scan line -->
+    <div class="scan-line" aria-hidden="true"></div>
+
+    <!-- Vignette overlay -->
+    <div class="hero-vignette" aria-hidden="true"></div>
+
+    <div class="container hero-content">
+      <div class="hero-inner">
+        <span class="section-label hero-badge">SERVING JAMAICA &amp; ST. KITTS</span>
+
+        <h1 class="hero-title">
+          PROTECTING<br />WHAT MATTERS<br />MOST
+        </h1>
+
+        <p class="hero-sub">
+          State-of-the-art electronic security systems for homes and businesses across Jamaica and the
+          Caribbean. Trusted expertise. Proven technology. Lasting protection.
+        </p>
+
+        <div class="hero-ctas">
+          <a href="/services" class="btn btn-purple">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+              <path d="M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2M9 5a2 2 0 002 2h2a2 2 0 002-2M9 5a2 2 0 012-2h2a2 2 0 012 2" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+            Our Services
+          </a>
+          <a href="/contact" class="btn btn-red">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+              <path d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+            Contact Us
+          </a>
+        </div>
+
+        <!-- Hero trust indicators -->
+        <div class="hero-trust">
+          <div class="trust-item">
+            <span class="trust-num">24/7</span>
+            <span class="trust-label">Support</span>
+          </div>
+          <div class="trust-divider" aria-hidden="true"></div>
+          <div class="trust-item">
+            <span class="trust-num">2</span>
+            <span class="trust-label">Countries</span>
+          </div>
+          <div class="trust-divider" aria-hidden="true"></div>
+          <div class="trust-item">
+            <span class="trust-num">4</span>
+            <span class="trust-label">Service Categories</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Scroll indicator -->
+    <div class="hero-scroll" aria-hidden="true">
+      <div class="scroll-line"></div>
+      <span class="scroll-label">SCROLL</span>
+    </div>
+  </section>
+
+  <!-- ==========================================
+       SERVICES SECTION
+       ========================================== -->
+  <section class="services-section" id="services" aria-labelledby="services-heading">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-label">WHAT WE DO</span>
+        <h2 class="section-title" id="services-heading">Comprehensive Security Solutions</h2>
+        <p class="section-desc">
+          From surveillance to fire protection, we deliver end-to-end electronic security systems
+          tailored to your property's unique requirements.
+        </p>
+      </div>
+
+      <div class="services-grid">
+        <!-- CCTV -->
+        <article class="service-card">
+          <div class="service-card-icon">
+            <svg width="40" height="40" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <!-- Camera body -->
+              <rect x="4" y="14" width="22" height="14" rx="2.5" fill="#1E2530" stroke="#423795" stroke-width="1.5"/>
+              <!-- Lens -->
+              <circle cx="15" cy="21" r="5" fill="#0F1218" stroke="#CE1B22" stroke-width="1.5"/>
+              <circle cx="15" cy="21" r="2.5" fill="#423795"/>
+              <!-- Viewfinder dot -->
+              <circle cx="15" cy="21" r="1" fill="#CE1B22"/>
+              <!-- Playback triangle -->
+              <path d="M28 18l8-4v14l-8-4v-6z" fill="#423795" stroke="#423795" stroke-width="0.5"/>
+              <!-- Mount -->
+              <rect x="17" y="8" width="4" height="8" rx="1" fill="#1E2530" stroke="#423795" stroke-width="1.2"/>
+              <!-- Indicator light -->
+              <circle cx="22" cy="16" r="1.2" fill="#CE1B22" opacity="0.9"/>
+            </svg>
+          </div>
+          <div class="service-card-body">
+            <h3 class="service-card-title">CCTV Solutions</h3>
+            <p class="service-card-desc">
+              Advanced closed-circuit television systems with HD and IP cameras, remote monitoring,
+              night vision, and scalable recording solutions for commercial and residential properties.
+            </p>
+          </div>
+          <a href="/services#cctv" class="service-card-link">
+            Learn More
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+              <path d="M5 12h14M12 5l7 7-7 7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </a>
+        </article>
+
+        <!-- Barrier Systems -->
+        <article class="service-card">
+          <div class="service-card-icon">
+            <svg width="40" height="40" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <!-- Gate post -->
+              <rect x="4" y="6" width="5" height="28" rx="1.5" fill="#423795"/>
+              <!-- Barrier arm -->
+              <rect x="9" y="14" width="22" height="4" rx="2" fill="#CE1B22" transform-origin="9 16" style="transform-box: fill-box;"/>
+              <!-- Barrier stripes on arm -->
+              <rect x="13" y="14" width="2" height="4" fill="#F8F9FA" opacity="0.5"/>
+              <rect x="19" y="14" width="2" height="4" fill="#F8F9FA" opacity="0.5"/>
+              <rect x="25" y="14" width="2" height="4" fill="#F8F9FA" opacity="0.5"/>
+              <!-- Control box -->
+              <rect x="3" y="18" width="7" height="5" rx="1" fill="#1E2530" stroke="#423795" stroke-width="1"/>
+              <!-- Control light -->
+              <circle cx="6.5" cy="20.5" r="1" fill="#CE1B22"/>
+              <!-- Ground line -->
+              <line x1="2" y1="34" x2="38" y2="34" stroke="#A0AAB4" stroke-width="1" stroke-dasharray="3 2"/>
+              <!-- Wheel -->
+              <circle cx="31" cy="18" r="2" fill="#1E2530" stroke="#423795" stroke-width="1.2"/>
+            </svg>
+          </div>
+          <div class="service-card-body">
+            <h3 class="service-card-title">Automated Barrier Systems</h3>
+            <p class="service-card-desc">
+              Automated vehicle access barriers and bollards for car parks, estates, and commercial
+              premises. Integrated with access control for seamless vehicular management.
+            </p>
+          </div>
+          <a href="/services#barriers" class="service-card-link">
+            Learn More
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+              <path d="M5 12h14M12 5l7 7-7 7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </a>
+        </article>
+
+        <!-- Access Control -->
+        <article class="service-card">
+          <div class="service-card-icon">
+            <svg width="40" height="40" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <!-- Fingerprint loops -->
+              <path d="M20 8c-6.63 0-12 5.37-12 12 0 3.73 1.7 7.06 4.37 9.26" stroke="#A0AAB4" stroke-width="1.2" stroke-linecap="round" fill="none"/>
+              <path d="M20 11c-4.97 0-9 4.03-9 9 0 2.6 1.1 4.95 2.87 6.63" stroke="#A0AAB4" stroke-width="1.2" stroke-linecap="round" fill="none"/>
+              <path d="M20 14c-2.76 0-5 2.24-5 5 0 1.55.71 2.94 1.82 3.87" stroke="#CE1B22" stroke-width="1.4" stroke-linecap="round" fill="none"/>
+              <path d="M20 17c-1.1 0-2 .9-2 2 0 .42.13.81.35 1.13" stroke="#CE1B22" stroke-width="1.4" stroke-linecap="round" fill="none"/>
+              <!-- Center dot -->
+              <circle cx="20" cy="19" r="1.5" fill="#423795"/>
+              <!-- Card -->
+              <rect x="22" y="6" width="14" height="9" rx="1.5" fill="#1E2530" stroke="#423795" stroke-width="1.2"/>
+              <rect x="23.5" y="8" width="5" height="3" rx="0.8" fill="#423795" opacity="0.6"/>
+              <line x1="24" y1="12.5" x2="35" y2="12.5" stroke="#A0AAB4" stroke-width="0.8" opacity="0.5"/>
+              <!-- Check mark -->
+              <circle cx="33" cy="28" r="5" fill="#423795"/>
+              <path d="M30.5 28l2 2 3.5-3.5" stroke="#F8F9FA" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </div>
+          <div class="service-card-body">
+            <h3 class="service-card-title">Card &amp; Biometric Access</h3>
+            <p class="service-card-desc">
+              Sophisticated access control systems using proximity cards, key fobs, PIN pads,
+              fingerprint, and facial recognition technology. Audit trails and zone management included.
+            </p>
+          </div>
+          <a href="/services#access" class="service-card-link">
+            Learn More
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+              <path d="M5 12h14M12 5l7 7-7 7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </a>
+        </article>
+
+        <!-- Fire Alarm -->
+        <article class="service-card">
+          <div class="service-card-icon">
+            <svg width="40" height="40" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <!-- Bell body -->
+              <path d="M20 6c-5.52 0-10 4.48-10 10v8l-2 4h24l-2-4V16c0-5.52-4.48-10-10-10z" fill="#1E2530" stroke="#423795" stroke-width="1.5"/>
+              <!-- Bell clapper -->
+              <rect x="18" y="30" width="4" height="4" rx="2" fill="#A0AAB4"/>
+              <!-- Sound waves -->
+              <path d="M6 12c-1.5 2-2 4.5-2 7" stroke="#423795" stroke-width="1.2" stroke-linecap="round" fill="none"/>
+              <path d="M34 12c1.5 2 2 4.5 2 7" stroke="#423795" stroke-width="1.2" stroke-linecap="round" fill="none"/>
+              <path d="M3 9c-2 3-3 6.5-3 10" stroke="#CE1B22" stroke-width="1" stroke-linecap="round" fill="none" opacity="0.6"/>
+              <path d="M37 9c2 3 3 6.5 3 10" stroke="#CE1B22" stroke-width="1" stroke-linecap="round" fill="none" opacity="0.6"/>
+              <!-- Alert dot on bell -->
+              <circle cx="26" cy="10" r="4" fill="#CE1B22"/>
+              <path d="M26 7.5v3M26 12v.5" stroke="#F8F9FA" stroke-width="1.4" stroke-linecap="round"/>
+            </svg>
+          </div>
+          <div class="service-card-body">
+            <h3 class="service-card-title">Fire Alarm &amp; Notification</h3>
+            <p class="service-card-desc">
+              Comprehensive fire detection and alarm systems with smoke detectors, heat sensors,
+              manual call points, and emergency notification for rapid emergency response.
+            </p>
+          </div>
+          <a href="/services#fire" class="service-card-link">
+            Learn More
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+              <path d="M5 12h14M12 5l7 7-7 7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </a>
+        </article>
+      </div>
+
+      <div class="services-cta-row">
+        <a href="/services" class="btn btn-purple">View All Services</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================
+       ABOUT / MISSION SECTION
+       ========================================== -->
+  <section class="mission-section" aria-labelledby="mission-heading">
+    <div class="container mission-inner">
+      <!-- Left: Big stat/quote -->
+      <div class="mission-left">
+        <div class="mission-quote-mark" aria-hidden="true">"</div>
+        <blockquote class="mission-quote">
+          <p>
+            Full service security company providing state of the art electronic security systems.
+            We use our vast experience, along with our knowledge to systematically ascertain what
+            security services our clients require.
+          </p>
+          <footer class="mission-quote-attribution">
+            <span class="attribution-name">Video-Access Security Solutions Ltd</span>
+            <span class="attribution-role">Our Mission</span>
+          </footer>
+        </blockquote>
+      </div>
+
+      <!-- Right: Company description -->
+      <div class="mission-right">
+        <span class="section-label">ABOUT US</span>
+        <h2 class="section-title mission-title" id="mission-heading">
+          Caribbean Security Expertise You Can Trust
+        </h2>
+        <p class="mission-body">
+          Video-Access Security Solutions Ltd is a leading B2B electronic security provider operating
+          across Jamaica and St. Kitts. With offices in Kingston and Basseterre, we serve commercial
+          clients, government institutions, and residential communities throughout the Caribbean.
+        </p>
+        <p class="mission-body">
+          Our team of certified engineers and security consultants brings decades of hands-on
+          experience to every installation. We partner with world-class manufacturers to deliver
+          solutions that meet international security standards — all supported by local service and
+          rapid response.
+        </p>
+        <div class="mission-stats">
+          <div class="mission-stat">
+            <span class="stat-num">2</span>
+            <span class="stat-label">Island Nations</span>
+          </div>
+          <div class="mission-stat">
+            <span class="stat-num">4</span>
+            <span class="stat-label">Service Lines</span>
+          </div>
+          <div class="mission-stat">
+            <span class="stat-num">24/7</span>
+            <span class="stat-label">Support</span>
+          </div>
+        </div>
+        <a href="/about" class="btn btn-purple">Learn More About Us</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================
+       WHY CHOOSE US SECTION
+       ========================================== -->
+  <section class="why-section" aria-labelledby="why-heading">
+    <div class="container">
+      <div class="section-header section-header--center">
+        <span class="section-label">WHY CHOOSE US</span>
+        <h2 class="section-title" id="why-heading">The Video-Access Advantage</h2>
+        <p class="section-desc">
+          Three pillars that make us the Caribbean's trusted security partner.
+        </p>
+      </div>
+
+      <div class="why-grid">
+        <div class="why-card">
+          <div class="why-card-num" aria-hidden="true">01</div>
+          <div class="why-card-icon">
+            <svg width="44" height="44" viewBox="0 0 44 44" fill="none" aria-hidden="true">
+              <circle cx="22" cy="22" r="20" fill="rgba(66,55,149,0.15)" stroke="#423795" stroke-width="1.5"/>
+              <!-- Experience icon: award ribbon -->
+              <circle cx="22" cy="18" r="8" fill="none" stroke="#423795" stroke-width="1.8"/>
+              <path d="M17 26l-3 6 8-3 8 3-3-6" fill="none" stroke="#CE1B22" stroke-width="1.5" stroke-linejoin="round"/>
+              <path d="M22 14v4M20 18l2 2 2-2" stroke="#F8F9FA" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </div>
+          <h3 class="why-card-title">Proven Experience</h3>
+          <p class="why-card-desc">
+            Years of hands-on deployments across Jamaica and St. Kitts. Our engineers hold
+            international certifications and stay current with evolving security technology.
+          </p>
+          <ul class="why-card-list">
+            <li>Certified installation teams</li>
+            <li>Government &amp; commercial projects</li>
+            <li>Post-installation maintenance</li>
+          </ul>
+        </div>
+
+        <div class="why-card why-card--featured">
+          <div class="why-card-num" aria-hidden="true">02</div>
+          <div class="why-card-icon">
+            <svg width="44" height="44" viewBox="0 0 44 44" fill="none" aria-hidden="true">
+              <circle cx="22" cy="22" r="20" fill="rgba(206,27,34,0.12)" stroke="#CE1B22" stroke-width="1.5"/>
+              <!-- Technology icon: chip -->
+              <rect x="14" y="14" width="16" height="16" rx="2" fill="none" stroke="#CE1B22" stroke-width="1.5"/>
+              <rect x="17" y="17" width="10" height="10" rx="1" fill="rgba(206,27,34,0.2)"/>
+              <line x1="14" y1="19" x2="10" y2="19" stroke="#CE1B22" stroke-width="1.2" stroke-linecap="round"/>
+              <line x1="14" y1="22" x2="10" y2="22" stroke="#CE1B22" stroke-width="1.2" stroke-linecap="round"/>
+              <line x1="14" y1="25" x2="10" y2="25" stroke="#CE1B22" stroke-width="1.2" stroke-linecap="round"/>
+              <line x1="30" y1="19" x2="34" y2="19" stroke="#CE1B22" stroke-width="1.2" stroke-linecap="round"/>
+              <line x1="30" y1="22" x2="34" y2="22" stroke="#CE1B22" stroke-width="1.2" stroke-linecap="round"/>
+              <line x1="30" y1="25" x2="34" y2="25" stroke="#CE1B22" stroke-width="1.2" stroke-linecap="round"/>
+              <line x1="19" y1="14" x2="19" y2="10" stroke="#CE1B22" stroke-width="1.2" stroke-linecap="round"/>
+              <line x1="25" y1="14" x2="25" y2="10" stroke="#CE1B22" stroke-width="1.2" stroke-linecap="round"/>
+              <line x1="19" y1="30" x2="19" y2="34" stroke="#CE1B22" stroke-width="1.2" stroke-linecap="round"/>
+              <line x1="25" y1="30" x2="25" y2="34" stroke="#CE1B22" stroke-width="1.2" stroke-linecap="round"/>
+            </svg>
+          </div>
+          <h3 class="why-card-title">State-of-the-Art Technology</h3>
+          <p class="why-card-desc">
+            We deploy only leading-brand equipment — HD IP cameras, AI-assisted intrusion detection,
+            biometric readers, and cloud-enabled management platforms.
+          </p>
+          <ul class="why-card-list">
+            <li>4K and IP-HD CCTV systems</li>
+            <li>Biometric &amp; smart card access</li>
+            <li>Remote monitoring portals</li>
+          </ul>
+        </div>
+
+        <div class="why-card">
+          <div class="why-card-num" aria-hidden="true">03</div>
+          <div class="why-card-icon">
+            <svg width="44" height="44" viewBox="0 0 44 44" fill="none" aria-hidden="true">
+              <circle cx="22" cy="22" r="20" fill="rgba(66,55,149,0.15)" stroke="#423795" stroke-width="1.5"/>
+              <!-- Coverage icon: map pin + globe -->
+              <circle cx="22" cy="22" r="9" fill="none" stroke="#423795" stroke-width="1.5"/>
+              <path d="M22 13v18M13 22h18" stroke="#423795" stroke-width="1" opacity="0.5"/>
+              <path d="M16 16c1.5 2 3.5 3.5 6 3.5s4.5-1.5 6-3.5M16 28c1.5-2 3.5-3.5 6-3.5s4.5 1.5 6 3.5" stroke="#423795" stroke-width="1" fill="none"/>
+              <circle cx="22" cy="22" r="2.5" fill="#CE1B22"/>
+            </svg>
+          </div>
+          <h3 class="why-card-title">Regional Coverage</h3>
+          <p class="why-card-desc">
+            With permanent offices in Kingston, Jamaica and Basseterre, St. Kitts, we provide
+            responsive local support across two island nations.
+          </p>
+          <ul class="why-card-list">
+            <li>2 countries, 2 offices</li>
+            <li>Rapid on-site response</li>
+            <li>Local parts &amp; service stock</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================
+       CONTACT CTA SECTION
+       ========================================== -->
+  <section class="contact-cta" aria-labelledby="cta-heading">
+    <div class="cta-bg" aria-hidden="true"></div>
+    <div class="container cta-inner">
+      <div class="cta-content">
+        <span class="section-label cta-label">GET STARTED TODAY</span>
+        <h2 class="cta-title" id="cta-heading">Ready to Secure Your Property?</h2>
+        <p class="cta-sub">
+          Contact our experts for a free site assessment. We'll design a security solution
+          tailored to your needs and budget — from a single camera to a full enterprise system.
+        </p>
+        <a href="/contact" class="btn btn-red cta-btn">Contact Us Today</a>
+      </div>
+
+      <div class="cta-contacts">
+        <div class="cta-office">
+          <div class="cta-office-flag">
+            <svg width="28" height="18" viewBox="0 0 28 18" fill="none" aria-hidden="true">
+              <rect width="28" height="18" rx="2" fill="#007749"/>
+              <path d="M0 0l28 18M28 0L0 18" stroke="#FED100" stroke-width="3"/>
+              <path d="M0 0l14 9L0 18" fill="#000000"/>
+              <path d="M28 0L14 9l14 9" fill="#000000"/>
+            </svg>
+            <span class="cta-office-country">Jamaica</span>
+          </div>
+          <address class="cta-office-addr">
+            <p>5 Sundown Crescent, Kingston 10</p>
+            <div class="cta-phones">
+              <a href="tel:+18767581909" class="cta-phone">(876) 758-1909</a>
+              <a href="tel:+18767584621" class="cta-phone">(876) 758-4621</a>
+              <a href="tel:+18767585249" class="cta-phone">(876) 758-5249</a>
+            </div>
+          </address>
+        </div>
+
+        <div class="cta-office-divider" aria-hidden="true"></div>
+
+        <div class="cta-office">
+          <div class="cta-office-flag">
+            <svg width="28" height="18" viewBox="0 0 28 18" fill="none" aria-hidden="true">
+              <rect width="28" height="18" rx="2" fill="#009E60"/>
+              <path d="M0 0l28 18" stroke="#FFD100" stroke-width="5"/>
+              <path d="M28 0L0 18" stroke="#FFD100" stroke-width="5"/>
+              <path d="M0 0l28 18" stroke="#000000" stroke-width="2"/>
+              <path d="M28 0L0 18" stroke="#000000" stroke-width="2"/>
+            </svg>
+            <span class="cta-office-country">St. Kitts</span>
+          </div>
+          <address class="cta-office-addr">
+            <p>South Independence Square Street, Basseterre</p>
+            <div class="cta-phones">
+              <a href="tel:+18694651603" class="cta-phone">(869) 465-1603</a>
+            </div>
+          </address>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <Footer />
+</Layout>
+
+<style>
+  /* ==========================================
+     HERO
+     ========================================== */
+  .hero {
+    position: relative;
+    min-height: 100svh;
+    display: flex;
+    align-items: center;
+    background-color: var(--color-dark);
+    overflow: hidden;
+    padding-top: 72px;
+  }
+
+  .hero-hex-overlay {
+    position: absolute;
+    inset: 0;
+    z-index: 0;
+    pointer-events: none;
+  }
+
+  /* Animated scan line */
+  .scan-line {
+    position: absolute;
+    left: 0;
+    right: 0;
+    height: 2px;
+    background: linear-gradient(
+      90deg,
+      transparent 0%,
+      rgba(206, 27, 34, 0) 10%,
+      rgba(206, 27, 34, 0.8) 50%,
+      rgba(206, 27, 34, 0) 90%,
+      transparent 100%
+    );
+    z-index: 2;
+    animation: scanline 4s linear infinite;
+    pointer-events: none;
+  }
+
+  @keyframes scanline {
+    0% {
+      top: 0;
+      opacity: 0;
+    }
+    5% {
+      opacity: 1;
+    }
+    95% {
+      opacity: 1;
+    }
+    100% {
+      top: 100%;
+      opacity: 0;
+    }
+  }
+
+  .hero-vignette {
+    position: absolute;
+    inset: 0;
+    background: radial-gradient(ellipse at center, transparent 40%, rgba(15, 18, 24, 0.7) 100%);
+    z-index: 1;
+    pointer-events: none;
+  }
+
+  .hero-content {
+    position: relative;
+    z-index: 3;
+    padding-block: clamp(4rem, 10vh, 8rem);
+  }
+
+  .hero-inner {
+    max-width: 780px;
+  }
+
+  .hero-badge {
+    margin-bottom: 1.5rem;
+  }
+
+  .hero-title {
+    font-family: var(--font-display);
+    font-size: clamp(3rem, 9vw, 7rem);
+    font-weight: 700;
+    line-height: 0.95;
+    letter-spacing: -0.01em;
+    color: var(--color-white);
+    text-transform: uppercase;
+    margin-bottom: 1.75rem;
+  }
+
+  .hero-sub {
+    font-size: clamp(1rem, 2vw, 1.2rem);
+    color: var(--color-silver);
+    max-width: 55ch;
+    line-height: 1.7;
+    margin-bottom: 2.5rem;
+  }
+
+  .hero-ctas {
+    display: flex;
+    gap: 1rem;
+    flex-wrap: wrap;
+    margin-bottom: 3.5rem;
+  }
+
+  /* Trust bar */
+  .hero-trust {
+    display: flex;
+    align-items: center;
+    gap: 2rem;
+    padding-top: 2rem;
+    border-top: 1px solid rgba(160, 170, 180, 0.15);
+  }
+
+  .trust-item {
+    display: flex;
+    flex-direction: column;
+    gap: 0.15rem;
+  }
+
+  .trust-num {
+    font-family: var(--font-display);
+    font-size: 1.75rem;
+    font-weight: 700;
+    color: var(--color-red);
+    line-height: 1;
+  }
+
+  .trust-label {
+    font-family: var(--font-mono);
+    font-size: 0.65rem;
+    letter-spacing: 0.15em;
+    text-transform: uppercase;
+    color: var(--color-silver);
+  }
+
+  .trust-divider {
+    width: 1px;
+    height: 36px;
+    background-color: rgba(160, 170, 180, 0.2);
+  }
+
+  /* Scroll indicator */
+  .hero-scroll {
+    position: absolute;
+    bottom: 2.5rem;
+    left: 50%;
+    transform: translateX(-50%);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0.5rem;
+    z-index: 3;
+    animation: scrollPulse 2.5s ease-in-out infinite;
+  }
+
+  @keyframes scrollPulse {
+    0%, 100% { opacity: 0.5; transform: translateX(-50%) translateY(0); }
+    50% { opacity: 1; transform: translateX(-50%) translateY(4px); }
+  }
+
+  .scroll-line {
+    width: 1px;
+    height: 36px;
+    background: linear-gradient(to bottom, transparent, var(--color-silver));
+  }
+
+  .scroll-label {
+    font-family: var(--font-mono);
+    font-size: 0.55rem;
+    letter-spacing: 0.25em;
+    color: var(--color-silver);
+    opacity: 0.6;
+  }
+
+  /* ==========================================
+     SERVICES
+     ========================================== */
+  .services-section {
+    background-color: var(--color-dark);
+    padding-block: var(--section-pad);
+  }
+
+  .section-header {
+    margin-bottom: 3.5rem;
+    max-width: 55ch;
+  }
+
+  .section-header--center {
+    max-width: none;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .section-title {
+    font-family: var(--font-display);
+    font-size: clamp(1.8rem, 4vw, 3rem);
+    font-weight: 700;
+    color: var(--color-white);
+    line-height: 1.1;
+    text-transform: uppercase;
+    margin-bottom: 1rem;
+  }
+
+  .section-desc {
+    font-size: 1rem;
+    color: var(--color-silver);
+    line-height: 1.7;
+    max-width: 55ch;
+  }
+
+  /* Service cards grid */
+  .services-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1.5rem;
+    margin-bottom: 3rem;
+  }
+
+  .service-card {
+    background-color: var(--color-slate);
+    border-left: 4px solid var(--color-purple);
+    padding: 2rem;
+    border-radius: 2px;
+    display: flex;
+    flex-direction: column;
+    gap: 1.25rem;
+    transition:
+      transform var(--transition-base),
+      border-color var(--transition-base),
+      box-shadow var(--transition-base);
+  }
+
+  .service-card:hover {
+    transform: translateY(-4px);
+    border-left-color: var(--color-red);
+    box-shadow: 0 16px 40px rgba(0, 0, 0, 0.35), 0 0 0 1px rgba(206, 27, 34, 0.15);
+  }
+
+  .service-card-icon {
+    width: 64px;
+    height: 64px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: rgba(66, 55, 149, 0.12);
+    border-radius: 4px;
+    border: 1px solid rgba(66, 55, 149, 0.25);
+  }
+
+  .service-card-body {
+    flex: 1;
+  }
+
+  .service-card-title {
+    font-family: var(--font-display);
+    font-size: 1.3rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    color: var(--color-white);
+    margin-bottom: 0.6rem;
+  }
+
+  .service-card-desc {
+    font-size: 0.9rem;
+    color: var(--color-silver);
+    line-height: 1.7;
+  }
+
+  .service-card-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.4rem;
+    font-family: var(--font-mono);
+    font-size: 0.75rem;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: var(--color-purple);
+    transition: color var(--transition-base), gap var(--transition-base);
+    align-self: flex-start;
+  }
+
+  .service-card-link:hover {
+    color: var(--color-red);
+    gap: 0.65rem;
+  }
+
+  .services-cta-row {
+    display: flex;
+    justify-content: center;
+  }
+
+  /* ==========================================
+     MISSION
+     ========================================== */
+  .mission-section {
+    background-color: var(--color-light);
+    color: var(--color-dark);
+    padding-block: var(--section-pad);
+    clip-path: polygon(0 3.5vw, 100% 0, 100% 100%, 0 100%);
+    margin-top: -3.5vw;
+  }
+
+  .mission-inner {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 5rem;
+    align-items: start;
+  }
+
+  .mission-left {
+    position: relative;
+  }
+
+  .mission-quote-mark {
+    font-family: var(--font-display);
+    font-size: 12rem;
+    font-weight: 700;
+    color: var(--color-purple);
+    opacity: 0.1;
+    line-height: 0.8;
+    position: absolute;
+    top: -1rem;
+    left: -1rem;
+    user-select: none;
+    pointer-events: none;
+  }
+
+  .mission-quote {
+    position: relative;
+    padding-left: 2rem;
+    border-left: 4px solid var(--color-purple);
+  }
+
+  .mission-quote p {
+    font-family: var(--font-display);
+    font-size: clamp(1.4rem, 3vw, 2rem);
+    font-weight: 600;
+    color: var(--color-dark);
+    line-height: 1.4;
+    font-style: italic;
+    margin-bottom: 2rem;
+  }
+
+  .mission-quote-attribution {
+    display: flex;
+    flex-direction: column;
+    gap: 0.2rem;
+  }
+
+  .attribution-name {
+    font-family: var(--font-display);
+    font-size: 0.9rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    color: var(--color-dark);
+  }
+
+  .attribution-role {
+    font-family: var(--font-mono);
+    font-size: 0.7rem;
+    letter-spacing: 0.15em;
+    text-transform: uppercase;
+    color: var(--color-purple);
+  }
+
+  .mission-right .section-label {
+    color: var(--color-red);
+  }
+
+  .mission-title {
+    color: var(--color-dark);
+  }
+
+  .mission-body {
+    font-size: 0.95rem;
+    color: #3a3f4a;
+    line-height: 1.8;
+    margin-bottom: 1.25rem;
+  }
+
+  .mission-stats {
+    display: flex;
+    gap: 2.5rem;
+    margin-block: 2rem;
+    padding-block: 1.5rem;
+    border-block: 1px solid rgba(66, 55, 149, 0.15);
+  }
+
+  .mission-stat {
+    display: flex;
+    flex-direction: column;
+    gap: 0.2rem;
+  }
+
+  .stat-num {
+    font-family: var(--font-display);
+    font-size: 2.25rem;
+    font-weight: 700;
+    color: var(--color-purple);
+    line-height: 1;
+  }
+
+  .stat-label {
+    font-family: var(--font-mono);
+    font-size: 0.65rem;
+    letter-spacing: 0.15em;
+    text-transform: uppercase;
+    color: #5a6070;
+  }
+
+  /* ==========================================
+     WHY CHOOSE US
+     ========================================== */
+  .why-section {
+    background-color: var(--color-dark);
+    padding-block: var(--section-pad);
+  }
+
+  .why-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1.5rem;
+    margin-top: 3rem;
+  }
+
+  .why-card {
+    background-color: var(--color-slate);
+    padding: 2.5rem 2rem;
+    border-radius: 2px;
+    position: relative;
+    overflow: hidden;
+    border-top: 3px solid var(--color-purple);
+    transition: transform var(--transition-base), box-shadow var(--transition-base);
+  }
+
+  .why-card--featured {
+    border-top-color: var(--color-red);
+  }
+
+  .why-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 20px 50px rgba(0, 0, 0, 0.4);
+  }
+
+  .why-card-num {
+    position: absolute;
+    top: 1.5rem;
+    right: 1.5rem;
+    font-family: var(--font-display);
+    font-size: 3.5rem;
+    font-weight: 700;
+    color: var(--color-white);
+    opacity: 0.04;
+    line-height: 1;
+    user-select: none;
+  }
+
+  .why-card-icon {
+    margin-bottom: 1.5rem;
+  }
+
+  .why-card-title {
+    font-family: var(--font-display);
+    font-size: 1.25rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    color: var(--color-white);
+    margin-bottom: 0.85rem;
+  }
+
+  .why-card-desc {
+    font-size: 0.875rem;
+    color: var(--color-silver);
+    line-height: 1.75;
+    margin-bottom: 1.25rem;
+  }
+
+  .why-card-list {
+    display: flex;
+    flex-direction: column;
+    gap: 0.45rem;
+  }
+
+  .why-card-list li {
+    font-family: var(--font-mono);
+    font-size: 0.75rem;
+    color: var(--color-silver);
+    opacity: 0.8;
+    padding-left: 1.1rem;
+    position: relative;
+  }
+
+  .why-card-list li::before {
+    content: "—";
+    position: absolute;
+    left: 0;
+    color: var(--color-red);
+    font-size: 0.7rem;
+  }
+
+  /* ==========================================
+     CONTACT CTA
+     ========================================== */
+  .contact-cta {
+    position: relative;
+    padding-block: var(--section-pad);
+    overflow: hidden;
+  }
+
+  .cta-bg {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(135deg, var(--color-purple) 0%, #2a2070 40%, #1a0a10 70%, var(--color-red) 100%);
+    z-index: 0;
+  }
+
+  .cta-bg::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='60' height='60'%3E%3Crect width='60' height='60' fill='none'/%3E%3Cpath d='M0 30h60M30 0v60' stroke='white' stroke-width='0.3' opacity='0.08'/%3E%3C/svg%3E");
+  }
+
+  .cta-inner {
+    position: relative;
+    z-index: 1;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 5rem;
+    align-items: center;
+  }
+
+  .cta-label {
+    color: rgba(248, 249, 250, 0.7);
+    margin-bottom: 1rem;
+  }
+
+  .cta-title {
+    font-family: var(--font-display);
+    font-size: clamp(2rem, 5vw, 3.5rem);
+    font-weight: 700;
+    text-transform: uppercase;
+    color: var(--color-white);
+    line-height: 1.05;
+    margin-bottom: 1rem;
+  }
+
+  .cta-sub {
+    font-size: 0.95rem;
+    color: rgba(248, 249, 250, 0.8);
+    line-height: 1.75;
+    margin-bottom: 2rem;
+    max-width: 48ch;
+  }
+
+  .cta-btn {
+    font-size: 1rem;
+    padding: 0.9rem 2.25rem;
+  }
+
+  .cta-contacts {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+  }
+
+  .cta-office {
+    display: flex;
+    flex-direction: column;
+    gap: 0.75rem;
+  }
+
+  .cta-office-flag {
+    display: flex;
+    align-items: center;
+    gap: 0.65rem;
+  }
+
+  .cta-office-country {
+    font-family: var(--font-display);
+    font-size: 0.9rem;
+    font-weight: 700;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: var(--color-white);
+  }
+
+  .cta-office-addr {
+    font-style: normal;
+    padding-left: 0.5rem;
+    border-left: 2px solid rgba(248, 249, 250, 0.2);
+  }
+
+  .cta-office-addr p {
+    font-size: 0.85rem;
+    color: rgba(248, 249, 250, 0.75);
+    margin-bottom: 0.5rem;
+  }
+
+  .cta-phones {
+    display: flex;
+    flex-direction: column;
+    gap: 0.25rem;
+  }
+
+  .cta-phone {
+    font-family: var(--font-mono);
+    font-size: 0.9rem;
+    font-weight: 500;
+    color: var(--color-white);
+    text-decoration: none;
+    transition: color var(--transition-base);
+  }
+
+  .cta-phone:hover {
+    color: rgba(248, 249, 250, 0.7);
+  }
+
+  .cta-office-divider {
+    height: 1px;
+    background: rgba(248, 249, 250, 0.15);
+  }
+
+  /* ==========================================
+     RESPONSIVE
+     ========================================== */
+  @media (max-width: 1024px) {
+    .mission-inner {
+      grid-template-columns: 1fr;
+      gap: 3rem;
+    }
+
+    .why-grid {
+      grid-template-columns: 1fr;
+    }
+
+    .cta-inner {
+      grid-template-columns: 1fr;
+      gap: 3rem;
+    }
+  }
+
+  @media (max-width: 768px) {
+    .services-grid {
+      grid-template-columns: 1fr;
+    }
+
+    .hero-trust {
+      gap: 1.25rem;
+    }
+
+    .mission-section {
+      clip-path: polygon(0 5vw, 100% 0, 100% 100%, 0 100%);
+      margin-top: -5vw;
+    }
+
+    .mission-quote p {
+      font-size: 1.25rem;
+    }
+
+    .mission-stats {
+      gap: 1.5rem;
+    }
+  }
+
+  @media (max-width: 480px) {
+    .hero-ctas {
+      flex-direction: column;
+    }
+
+    .hero-ctas .btn {
+      width: 100%;
+      justify-content: center;
+    }
+
+    .hero-trust {
+      flex-wrap: wrap;
+    }
+
+    .trust-divider {
+      display: none;
+    }
+  }
+</style>
