@@ -2,12 +2,116 @@
 interface Props {
   title: string;
   description?: string;
+  ogImage?: string;
+  noindex?: boolean;
 }
 
 const {
   title,
   description = "Full service electronic security company providing state of the art CCTV, access control, barrier systems, and fire alarm solutions across Jamaica and the Caribbean.",
+  ogImage = "/og-image.png",
+  noindex = false,
 } = Astro.props;
+
+const siteURL = "https://videoaccesssecurity.netlify.app";
+const canonicalURL = new URL(Astro.url.pathname, siteURL).href;
+const fullTitle = `${title} | Video-Access Security Solutions Ltd`;
+const ogImageURL = new URL(ogImage, siteURL).href;
+
+const organizationSchema = {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": `${siteURL}/#organization`,
+      "name": "Video-Access Security Solutions Ltd",
+      "url": siteURL,
+      "logo": {
+        "@type": "ImageObject",
+        "url": `${siteURL}/favicon.png`,
+        "width": 180,
+        "height": 180,
+      },
+      "description": "Full service electronic security company providing state of the art CCTV, access control, barrier systems, and fire alarm solutions across Jamaica and St. Kitts.",
+      "email": "info@videoaccesssecurity.com",
+      "areaServed": ["Jamaica", "Saint Kitts and Nevis"],
+      "hasOfferCatalog": {
+        "@type": "OfferCatalog",
+        "name": "Electronic Security Services",
+        "itemListElement": [
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "CCTV Solutions" } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Automated Barrier Systems" } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Card & Biometric Access Control" } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Fire Alarm & Notification" } },
+        ],
+      },
+      "location": [
+        {
+          "@type": "LocalBusiness",
+          "@id": `${siteURL}/#jamaica-office`,
+          "name": "Video-Access Security Solutions Ltd — Jamaica",
+          "telephone": "+18767581909",
+          "email": "info@videoaccesssecurity.com",
+          "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "5 Sundown Crescent",
+            "addressLocality": "Kingston",
+            "postalCode": "10",
+            "addressCountry": "JM",
+          },
+          "geo": {
+            "@type": "GeoCoordinates",
+            "latitude": 17.9967,
+            "longitude": -76.7936,
+          },
+          "openingHoursSpecification": [
+            {
+              "@type": "OpeningHoursSpecification",
+              "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday"],
+              "opens": "08:00",
+              "closes": "17:00",
+            },
+          ],
+          "priceRange": "$$",
+        },
+        {
+          "@type": "LocalBusiness",
+          "@id": `${siteURL}/#stkitts-office`,
+          "name": "Video-Access Security Solutions Ltd — St. Kitts",
+          "telephone": "+18694651603",
+          "email": "info@videoaccesssecurity.com",
+          "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "South Independence Square Street",
+            "addressLocality": "Basseterre",
+            "addressCountry": "KN",
+          },
+          "geo": {
+            "@type": "GeoCoordinates",
+            "latitude": 17.2948,
+            "longitude": -62.7261,
+          },
+          "openingHoursSpecification": [
+            {
+              "@type": "OpeningHoursSpecification",
+              "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday"],
+              "opens": "08:00",
+              "closes": "17:00",
+            },
+          ],
+          "priceRange": "$$",
+        },
+      ],
+    },
+    {
+      "@type": "WebSite",
+      "@id": `${siteURL}/#website`,
+      "url": siteURL,
+      "name": "Video-Access Security Solutions Ltd",
+      "publisher": { "@id": `${siteURL}/#organization` },
+    },
+  ],
+};
 ---
 
 <!doctype html>
@@ -17,11 +121,38 @@ const {
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta name="description" content={description} />
     <meta name="generator" content={Astro.generator} />
+    {noindex && <meta name="robots" content="noindex, nofollow" />}
+
+    <!-- Canonical -->
+    <link rel="canonical" href={canonicalURL} />
+
+    <!-- Open Graph -->
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content={canonicalURL} />
+    <meta property="og:title" content={fullTitle} />
+    <meta property="og:description" content={description} />
+    <meta property="og:image" content={ogImageURL} />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:site_name" content="Video-Access Security Solutions Ltd" />
+    <meta property="og:locale" content="en_JM" />
+
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content={fullTitle} />
+    <meta name="twitter:description" content={description} />
+    <meta name="twitter:image" content={ogImageURL} />
+
+    <!-- Favicons -->
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <link rel="icon" type="image/png" href="/favicon.png" />
     <link rel="icon" sizes="any" href="/favicon.ico" />
     <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
-    <title>{title} | Video-Access Security Solutions Ltd</title>
+
+    <title>{fullTitle}</title>
+
+    <!-- Structured Data -->
+    <script type="application/ld+json" set:html={JSON.stringify(organizationSchema)} />
 
     <!-- Google Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com" />

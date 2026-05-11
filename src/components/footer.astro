@@ -80,7 +80,13 @@ const services = [
             <svg width="14" height="14" viewBox="0 0 24 24" fill="none" aria-hidden="true">
               <path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z" fill="#A0AAB4"/>
             </svg>
-            <span>5 Sundown Crescent, Kingston 10</span>
+            <a href="https://maps.google.com/?q=5+Sundown+Crescent+Kingston+10+Jamaica" target="_blank" rel="noopener noreferrer" class="footer-address-link">5 Sundown Crescent, Kingston 10</a>
+          </div>
+          <div class="footer-contact-item">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+              <path d="M20 4H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z" fill="#A0AAB4"/>
+            </svg>
+            <a href="mailto:info@videoaccesssecurity.com" class="footer-phone">info@videoaccesssecurity.com</a>
           </div>
           <div class="footer-contact-item">
             <svg width="14" height="14" viewBox="0 0 24 24" fill="none" aria-hidden="true">
@@ -103,7 +109,13 @@ const services = [
             <svg width="14" height="14" viewBox="0 0 24 24" fill="none" aria-hidden="true">
               <path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z" fill="#A0AAB4"/>
             </svg>
-            <span>South Independence Square Street, Basseterre</span>
+            <a href="https://maps.google.com/?q=South+Independence+Square+Street+Basseterre+St+Kitts" target="_blank" rel="noopener noreferrer" class="footer-address-link">South Independence Square Street, Basseterre</a>
+          </div>
+          <div class="footer-contact-item">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+              <path d="M20 4H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z" fill="#A0AAB4"/>
+            </svg>
+            <a href="mailto:info@videoaccesssecurity.com" class="footer-phone">info@videoaccesssecurity.com</a>
           </div>
           <div class="footer-contact-item">
             <svg width="14" height="14" viewBox="0 0 24 24" fill="none" aria-hidden="true">
@@ -277,10 +289,23 @@ const services = [
     color: var(--color-silver);
     transition: color var(--transition-base);
     text-decoration: none;
+    word-break: break-all;
   }
 
   .footer-phone:hover {
     color: var(--color-red);
+  }
+
+  .footer-address-link {
+    font-size: 0.875rem;
+    color: var(--color-silver);
+    text-decoration: none;
+    transition: color var(--transition-base);
+  }
+
+  .footer-address-link:hover {
+    color: var(--color-white);
+    text-decoration: underline;
   }
 
   /* Bottom bar */

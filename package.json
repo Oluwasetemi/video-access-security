@@ -8,9 +8,17 @@
     "dev": "astro dev",
     "build": "astro build",
     "preview": "astro preview",
-    "astro": "astro"
+    "astro": "astro",
+    "lint": "eslint .",
+    "lint:fix": "eslint . --fix"
   },
   "dependencies": {
+    "@astrojs/sitemap": "^3.7.2",
     "astro": "^5.17.1"
+  },
+  "devDependencies": {
+    "@setemiojo/eslint-config": "^8.2.2",
+    "@setemiojo/utils": "^0.0.6",
+    "eslint": "^10.3.0"
   }
 }

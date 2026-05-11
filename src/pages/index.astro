@@ -453,7 +453,7 @@ import Footer from "../components/footer.astro";
             <span class="cta-office-country">Jamaica</span>
           </div>
           <address class="cta-office-addr">
-            <p>5 Sundown Crescent, Kingston 10</p>
+            <a href="https://maps.google.com/?q=5+Sundown+Crescent+Kingston+10+Jamaica" target="_blank" rel="noopener noreferrer" class="cta-address-link">5 Sundown Crescent, Kingston 10</a>
             <div class="cta-phones">
               <a href="tel:+18767581909" class="cta-phone">(876) 758-1909</a>
               <a href="tel:+18767584621" class="cta-phone">(876) 758-4621</a>
@@ -476,7 +476,7 @@ import Footer from "../components/footer.astro";
             <span class="cta-office-country">St. Kitts</span>
           </div>
           <address class="cta-office-addr">
-            <p>South Independence Square Street, Basseterre</p>
+            <a href="https://maps.google.com/?q=South+Independence+Square+Street+Basseterre+St+Kitts" target="_blank" rel="noopener noreferrer" class="cta-address-link">South Independence Square Street, Basseterre</a>
             <div class="cta-phones">
               <a href="tel:+18694651603" class="cta-phone">(869) 465-1603</a>
             </div>
@@ -1088,10 +1088,19 @@ import Footer from "../components/footer.astro";
     border-left: 2px solid rgba(248, 249, 250, 0.2);
   }
 
-  .cta-office-addr p {
+  .cta-office-addr p,
+  .cta-address-link {
     font-size: 0.85rem;
     color: rgba(248, 249, 250, 0.75);
     margin-bottom: 0.5rem;
+    display: block;
+    text-decoration: none;
+    transition: color var(--transition-base);
+  }
+
+  .cta-address-link:hover {
+    color: rgba(248, 249, 250, 1);
+    text-decoration: underline;
   }
 
   .cta-phones {

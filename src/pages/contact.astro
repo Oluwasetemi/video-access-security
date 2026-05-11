@@ -65,7 +65,14 @@ import Footer from "../components/footer.astro";
           to discuss your requirements.
         </p>
 
-        <form class="contact-form" name="contact" method="POST" data-netlify="true" netlify-honeypot="bot-field">
+        <form class="contact-form" name="contact" method="POST" data-netlify="true" netlify-honeypot="bot-field" action="/contact#form-sent">
+          <!-- Required by Netlify for static-site form detection -->
+          <input type="hidden" name="form-name" value="contact" />
+          <!-- Honeypot spam trap — must be in DOM but visually hidden -->
+          <p class="form-honeypot" aria-hidden="true">
+            <label>Don't fill this out if you're human: <input name="bot-field" tabindex="-1" autocomplete="off" /></label>
+          </p>
+
           <div class="form-row">
             <div class="form-group">
               <label for="first-name" class="form-label">First Name <span class="form-required" aria-hidden="true">*</span></label>
@@ -243,7 +250,9 @@ import Footer from "../components/footer.astro";
             <div>
               <p class="office-detail-label">Address</p>
               <address class="office-address">
-                5 Sundown Crescent<br />Kingston 10, Jamaica
+                <a href="https://maps.google.com/?q=5+Sundown+Crescent+Kingston+10+Jamaica" target="_blank" rel="noopener noreferrer" class="address-link">
+                  5 Sundown Crescent<br />Kingston 10, Jamaica
+                </a>
               </address>
             </div>
           </div>
@@ -267,6 +276,18 @@ import Footer from "../components/footer.astro";
                   <span class="phone-num">(876) 758-5249</span>
                 </a>
               </div>
+            </div>
+          </div>
+
+          <div class="office-detail">
+            <div class="office-detail-icon" aria-hidden="true">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none">
+                <path d="M20 4H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z" fill="#CE1B22"/>
+              </svg>
+            </div>
+            <div>
+              <p class="office-detail-label">Email</p>
+              <a href="mailto:info@videoaccesssecurity.com" class="office-email">info@videoaccesssecurity.com</a>
             </div>
           </div>
 
@@ -313,7 +334,9 @@ import Footer from "../components/footer.astro";
             <div>
               <p class="office-detail-label">Address</p>
               <address class="office-address">
-                South Independence Square Street<br />Basseterre, St. Kitts
+                <a href="https://maps.google.com/?q=South+Independence+Square+Street+Basseterre+St+Kitts" target="_blank" rel="noopener noreferrer" class="address-link">
+                  South Independence Square Street<br />Basseterre, St. Kitts
+                </a>
               </address>
             </div>
           </div>
@@ -331,6 +354,18 @@ import Footer from "../components/footer.astro";
                   <span class="phone-num">(869) 465-1603</span>
                 </a>
               </div>
+            </div>
+          </div>
+
+          <div class="office-detail">
+            <div class="office-detail-icon" aria-hidden="true">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none">
+                <path d="M20 4H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z" fill="#CE1B22"/>
+              </svg>
+            </div>
+            <div>
+              <p class="office-detail-label">Email</p>
+              <a href="mailto:info@videoaccesssecurity.com" class="office-email">info@videoaccesssecurity.com</a>
             </div>
           </div>
 
@@ -867,6 +902,42 @@ import Footer from "../components/footer.astro";
 
   .emergency-desc a:hover {
     text-decoration: underline;
+  }
+
+  /* Honeypot field — hidden from humans, visible to bots */
+  .form-honeypot {
+    position: absolute;
+    left: -9999px;
+    top: -9999px;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+  }
+
+  /* Linked address */
+  .address-link {
+    color: var(--color-dark);
+    text-decoration: none;
+    transition: color var(--transition-base);
+  }
+
+  .address-link:hover {
+    color: var(--color-purple);
+    text-decoration: underline;
+  }
+
+  /* Email link in office card */
+  .office-email {
+    font-family: var(--font-mono);
+    font-size: 0.875rem;
+    color: var(--color-dark);
+    text-decoration: none;
+    transition: color var(--transition-base);
+    word-break: break-all;
+  }
+
+  .office-email:hover {
+    color: var(--color-red);
   }
 
   /* MAP SECTION */

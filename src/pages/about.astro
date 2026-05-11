@@ -215,7 +215,9 @@ import Footer from "../components/footer.astro";
                 <path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z" fill="#CE1B22"/>
               </svg>
               <address class="location-address">
-                5 Sundown Crescent<br />Kingston 10, Jamaica
+                <a href="https://maps.google.com/?q=5+Sundown+Crescent+Kingston+10+Jamaica" target="_blank" rel="noopener noreferrer" class="location-address-link">
+                  5 Sundown Crescent<br />Kingston 10, Jamaica
+                </a>
               </address>
             </div>
             <div class="location-detail-row">
@@ -256,7 +258,9 @@ import Footer from "../components/footer.astro";
                 <path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z" fill="#CE1B22"/>
               </svg>
               <address class="location-address">
-                South Independence Square Street<br />Basseterre, St. Kitts
+                <a href="https://maps.google.com/?q=South+Independence+Square+Street+Basseterre+St+Kitts" target="_blank" rel="noopener noreferrer" class="location-address-link">
+                  South Independence Square Street<br />Basseterre, St. Kitts
+                </a>
               </address>
             </div>
             <div class="location-detail-row">
@@ -637,6 +641,17 @@ import Footer from "../components/footer.astro";
     font-size: 0.9rem;
     color: var(--color-silver);
     line-height: 1.6;
+  }
+
+  .location-address-link {
+    color: var(--color-silver);
+    text-decoration: none;
+    transition: color var(--transition-base);
+  }
+
+  .location-address-link:hover {
+    color: var(--color-white);
+    text-decoration: underline;
   }
 
   .location-phones {
